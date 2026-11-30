@@ -1,0 +1,12 @@
+{
+  "pluginId": "bakatsuki",
+  "match": { "caseInsensitive": true, "trim": true },
+  "rules": [
+    { "raw": ["Action", "Adventure"], "anchors": ["action", "adventure"] },
+    { "raw": ["Fantasy", "Magic"], "anchors": ["fantasy"] },
+    { "raw": ["Romance", "Love"], "anchors": ["romance"] },
+    { "raw": ["Mystery", "Detective"], "anchors": ["mystery"] },
+    { "raw": ["Sci-Fi", "Science Fiction"], "anchors": ["scifi"] },
+    { "raw": "*", "tags": ["unsorted"] }
+  ]
+}
