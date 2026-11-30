@@ -19,7 +19,8 @@ pub struct TaxonomyItem {
 #[serde(rename_all = "camelCase")]
 pub struct Crosswalk {
     pub plugin_id: String,
-    #[serde(default)] pub match_: MatchOptions,
+    #[serde(default, rename = "match")]
+    pub match_: MatchOptions,
     pub rules: Vec<CrosswalkRule>,
 }
 
@@ -104,4 +105,5 @@ mod tests {
     #[test] fn routes_fanfiction_by_tag() { let mapped = map_raw(&["Fanfiction", "Sci-Fi"], &taxonomy(), &crosswalk()).unwrap(); assert_eq!(mapped.kind, "fanfic"); assert_eq!(mapped.anchors, vec!["scifi"]); assert_eq!(mapped.tags, vec!["fanfiction"]); }
     #[test] fn falls_back_with_wildcard() { let mapped = map_raw(&["Unknown"], &taxonomy(), &crosswalk()).unwrap(); assert_eq!(mapped.kind, "novel"); assert_eq!(mapped.tags, vec!["unsorted"]); }
     #[test] fn normalizes_case_and_whitespace() { let mapped = map_raw(&["  sci-fi  "], &taxonomy(), &crosswalk()).unwrap(); assert_eq!(mapped.anchors, vec!["scifi"]); }
+    #[test] fn deserializes_real_crosswalk_match_field() { let crosswalk: Crosswalk = serde_json::from_str(r#"{"pluginId":"ao3","match":{"caseInsensitive":true,"trim":true},"rules":[{"raw":"*","tags":["fanfiction"]}]}"#).unwrap(); assert!(crosswalk.match_.case_insensitive); }
 }
