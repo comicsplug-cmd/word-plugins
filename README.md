@@ -1,52 +1,40 @@
 # WORD Plugins
 
-A separate plugin and metadata-classification system for WORD.
+A separate Rust crate workspace containing the source adapters and metadata classification used by WORD Reader. It is designed for the Android APK in `comicsplug-cmd/word-reader`; LNReader is reference material only, not a runtime or compatibility target.
 
-WORD Plugins is LNReader-ABI compatible, but its registry and taxonomy are owned by this project. The reader remains responsible only for plugin execution and presentation.
+## Runtime model
 
-## Classification model
+All executable source code is Rust and is compiled into the APK. The reader depends on this workspace at a pinned revision. Source updates therefore ship with an app release; no downloaded executable code, JavaScript runtime, or QuickJS bridge is used.
 
-- **Anchors** are the canonical reader genres.
-- **Tags** are curated source metadata labels.
-- A tag with `route: "fanfic"` routes mapped results to the fanfiction section.
-- Fanfiction routing is never inferred from titles or heuristics.
+Each source implements the shared `word-plugin-api` contract. The `word-sources` crate owns the compiled source registry and Rust scraper adapters. Adapters use the shared HTTP context and return typed raw metadata. The taxonomy crate maps raw source genres and tags through source-specific crosswalk data into canonical anchors and curated tags. A mapped `fanfiction` tag routes a work to the fanfiction shelf; there are no title or source-name heuristics in the mapping engine.
 
-## Layout
+## Workspace
 
 ```text
-taxonomy/       Canonical master list and JSON Schema
-plugins/        LNReader-compatible plugins and crosswalks
-crates/         Rust taxonomy, registry, and CLI tooling
-.tools/         Build and test tooling
-.github/        CI and publishing workflows
-.dist/          Generated release artifacts (published on dist)
+taxonomy/                 Canonical anchor/tag master list and schema
+plugins/                   Per-source metadata crosswalks
+crates/plugin-api/         Typed Rust source contract and shared HTTP client
+crates/sources/            Compiled source adapters and registry
+crates/taxonomy/           Crosswalk validation and metadata mapping
+crates/registry/           Reader-facing registry data contract
+crates/wp-cli/             Validation and generation tooling
 ```
 
-## Starter sources
+## Performance and reliability
 
-- Baka-Tsuki
-- NovelFire
-- Archive of Our Own
-- NovelFull
-
-The registry remains LNReader-compatible while extending each source record with anchors, tags, crosswalk URLs, and mapping URLs.
+- Reuse a configured HTTP client so connection pools and timeouts are shared.
+- Keep site-specific parsing in small Rust adapters; keep taxonomy decisions in crosswalk data.
+- Treat network, HTTP status, rate limits, missing content, and parse failures as distinct errors.
+- Test adapters against saved HTML fixtures, then use small live smoke checks separately.
+- Validate all crosswalk IDs against the canonical taxonomy in CI.
 
 ## Development
 
 ```bash
+cargo fmt --all -- --check
+cargo clippy --workspace --all-targets -- -D warnings
 cargo test --workspace
 cargo run -p wp-cli -- validate
-cargo run -p wp-cli -- build
-cargo run -p wp-cli -- registry
 ```
 
-## Reader contract
-
-Plugin execution keeps the LNReader `exports.default` ABI:
-
-- `popularNovels`
-- `searchNovels`
-- `parseNovel`
-- `parseChapter`
-
-Plugin metadata is mapped at build time. Runtime readers consume precomputed anchors and tags without implementing the taxonomy themselves.
+Changing scraper implementation requires publishing a new APK. Taxonomy and crosswalks can be reviewed and regenerated independently, but are included in the app build so the runtime behavior stays versioned and deterministic.
