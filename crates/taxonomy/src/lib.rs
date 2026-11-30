@@ -123,15 +123,13 @@ pub fn map_raw(
             }
         }
 
-        if !matched {
-            if let Some(fallback) = crosswalk
-                .rules
-                .iter()
-                .find(|rule| rule.raw.as_str() == Some("*"))
-            {
-                anchors.extend(fallback.anchors.iter().cloned());
-                tags.extend(fallback.tags.iter().cloned());
-            }
+        let fallback = crosswalk
+            .rules
+            .iter()
+            .find(|rule| rule.raw.as_str() == Some("*"));
+        if let (false, Some(fallback)) = (matched, fallback) {
+            anchors.extend(fallback.anchors.iter().cloned());
+            tags.extend(fallback.tags.iter().cloned());
         }
     }
 
@@ -235,5 +233,24 @@ mod tests {
         )
         .unwrap();
         assert!(validate_crosswalk(&taxonomy, &crosswalk).is_err());
+    }
+
+    #[test]
+    fn ao3_crosswalk_routes_explicit_fanfiction_metadata() {
+        let taxonomy = taxonomy();
+        let crosswalk: Crosswalk = serde_json::from_str(include_str!(
+            "../../../plugins/english/ao3/crosswalk.json"
+        ))
+        .unwrap();
+        let mapped = map_raw(
+            &["Fanfiction", "Romance", "Unmapped AO3 tag"],
+            &taxonomy,
+            &crosswalk,
+        )
+        .unwrap();
+        assert_eq!(mapped.kind, "fanfic");
+        assert_eq!(mapped.anchors, vec!["romance"]);
+        assert!(mapped.tags.contains(&"fanfiction".to_string()));
+        assert!(mapped.tags.contains(&"unsorted".to_string()));
     }
 }

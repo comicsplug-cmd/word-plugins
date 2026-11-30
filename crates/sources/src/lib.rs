@@ -1,4 +1,4 @@
-use std::collections::BTreeMap;
+use std::collections::{btree_map::Entry, BTreeMap};
 use std::sync::Arc;
 
 use thiserror::Error;
@@ -26,11 +26,13 @@ impl SourceRegistry {
         if id.trim().is_empty() {
             return Err(RegistryError::EmptySourceId);
         }
-        if self.sources.contains_key(id) {
-            return Err(RegistryError::DuplicateSource(id.to_string()));
+        match self.sources.entry(id) {
+            Entry::Vacant(entry) => {
+                entry.insert(Arc::new(source));
+                Ok(())
+            }
+            Entry::Occupied(entry) => Err(RegistryError::DuplicateSource(entry.key().to_string())),
         }
-        self.sources.insert(id, Arc::new(source));
-        Ok(())
     }
 
     pub fn get(&self, id: &str) -> Option<Arc<dyn SourcePlugin>> {
