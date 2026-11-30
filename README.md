@@ -17,7 +17,7 @@ crates/plugin-api/         Typed Rust source contract and shared HTTP client
 crates/sources/            Compiled source adapters and registry
 crates/taxonomy/           Crosswalk validation and metadata mapping
 crates/registry/           Reader-facing registry data contract
-crates/wp-cli/             Validation and generation tooling
+crates/wp-cli/             Crosswalk validation tooling
 ```
 
 ## Performance and reliability
