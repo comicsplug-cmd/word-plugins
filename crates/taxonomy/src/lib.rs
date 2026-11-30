@@ -250,7 +250,7 @@ mod tests {
         .unwrap();
         assert_eq!(mapped.kind, "fanfic");
         assert_eq!(mapped.anchors, vec!["romance"]);
-        assert!(mapped.tags.contains(&"fanfiction".to_string()));
-        assert!(mapped.tags.contains(&"unsorted".to_string()));
+        assert!(mapped.tags.iter().any(|tag| tag == "fanfiction"));
+        assert!(mapped.tags.iter().any(|tag| tag == "unsorted"));
     }
 }
