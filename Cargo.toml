@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/taxonomy", "crates/registry", "crates/wp-cli"]
+resolver = "2"
