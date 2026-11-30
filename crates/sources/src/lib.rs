@@ -6,6 +6,8 @@ use word_plugin_api::SourcePlugin;
 
 #[derive(Debug, Error, PartialEq, Eq)]
 pub enum RegistryError {
+    #[error("source id cannot be empty")]
+    EmptySourceId,
     #[error("source id '{0}' is already registered")]
     DuplicateSource(String),
 }
@@ -21,6 +23,9 @@ impl SourceRegistry {
         P: SourcePlugin + 'static,
     {
         let id = source.id();
+        if id.trim().is_empty() {
+            return Err(RegistryError::EmptySourceId);
+        }
         if self.sources.contains_key(id) {
             return Err(RegistryError::DuplicateSource(id.to_string()));
         }
@@ -96,15 +101,20 @@ mod tests {
     }
 
     #[test]
-    fn rejects_duplicate_ids_and_returns_sorted_sources() {
+    fn rejects_empty_and_duplicate_ids_and_returns_sorted_sources() {
         let mut registry = SourceRegistry::default();
+        assert_eq!(
+            registry.register(TestSource(" ")),
+            Err(RegistryError::EmptySourceId)
+        );
         registry.register(TestSource("z-source")).unwrap();
         registry.register(TestSource("a-source")).unwrap();
         assert_eq!(
             registry.register(TestSource("z-source")),
             Err(RegistryError::DuplicateSource("z-source".into()))
         );
-        let ids: Vec<_> = registry.all().iter().map(|source| source.id()).collect();
+        let sources = registry.all();
+        let ids: Vec<_> = sources.iter().map(|source| source.id()).collect();
         assert_eq!(ids, vec!["a-source", "z-source"]);
     }
 }

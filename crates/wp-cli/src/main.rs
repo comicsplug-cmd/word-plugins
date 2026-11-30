@@ -1,5 +1,6 @@
 use std::error::Error;
 use std::fs;
+use std::io::{Error as IoError, ErrorKind};
 use std::path::{Path, PathBuf};
 
 use word_taxonomy::{validate_crosswalk, Crosswalk, Taxonomy};
@@ -12,9 +13,8 @@ fn main() -> Result<(), Box<dyn Error>> {
     }
 
     let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../..");
-    let taxonomy: Taxonomy = serde_json::from_slice(
-        &fs::read(root.join("taxonomy/master.json"))?,
-    )?;
+    let taxonomy: Taxonomy =
+        serde_json::from_slice(&fs::read(root.join("taxonomy/master.json"))?)?;
     let mut count = 0;
     validate_directory(&root.join("plugins"), &taxonomy, &mut count)?;
     println!("validated {count} plugin crosswalk(s)");
@@ -37,8 +37,12 @@ fn validate_directory(
             validate_directory(&path, taxonomy, count)?;
         } else if path.file_name().is_some_and(|name| name == "crosswalk.json") {
             let crosswalk: Crosswalk = serde_json::from_slice(&fs::read(&path)?)?;
-            validate_crosswalk(taxonomy, &crosswalk)
-                .map_err(|error| format!("{}: {error}", path.display()))?;
+            validate_crosswalk(taxonomy, &crosswalk).map_err(|error| {
+                IoError::new(
+                    ErrorKind::InvalidData,
+                    format!("{}: {error}", path.display()),
+                )
+            })?;
             *count += 1;
         }
     }
