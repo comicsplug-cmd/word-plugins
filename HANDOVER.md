@@ -68,11 +68,17 @@ npm ci --prefix probes
 
 ## Current state
 
-- Repo: `https://github.com/comicsplug-cmd/word-plugins` (private, `main`).
-- The consolidation to the JS-runtime + Rust-toolchain design is complete
-  locally and the full pipeline is green:
+- Repo: `https://github.com/comicsplug-cmd/word-plugins` (public, `main`).
+- The consolidation to the JS-runtime + Rust-toolchain design is complete and
+  the full pipeline is green locally and in CI:
   `fmt`, `clippy -D warnings`, `test` (10 taxonomy tests), `validate`,
   `probe`, `build`, `verify` (19 assets).
+- Public pack base URL (verified HTTP 200, no auth):
+  `https://raw.githubusercontent.com/comicsplug-cmd/word-plugins/main/dist`
+  - manifest: `.../dist/sources.manifest.json`
+  - bundles: `.../dist/bundles/<id>.js`
+  - crosswalks: `.../dist/crosswalks/<id>.json`
+  - taxonomy: `.../dist/taxonomy.json`
 - `crates/plugin-api`, `crates/sources`, `crates/registry`, `crates/wp-cli`
   have been removed. `src/` and `probes/` came from the local `word-sources`
   scaffold.
@@ -83,9 +89,8 @@ npm ci --prefix probes
   `crosswalks/*.json` (manifest schema 2).
 - `matrix/latest.json` holds the latest local probe evidence.
 - CI is rewritten for the new workspace (`ci.yml`, `probe.yml`).
-- GitHub repo is private. Raw `dist` URLs require auth unless the repo is made
-  public or `dist` is mirrored to a public repo. The app cannot fetch a private
-  raw URL. Decide the public distribution path before wiring v0.1.1.
+- GitHub repo is public and CI is green. Raw `dist` URLs are fetchable
+  unauthenticated; the app can consume the pack directly.
 
 ## Source plan
 
@@ -129,12 +134,10 @@ curation reason, and add its crosswalk in the same change.
 
 ## Next steps
 
-1. Commit and push `main`; confirm CI green.
-2. Decide public manifest hosting (make the repo public, or mirror `dist/` to a
-   public repo/Pages/CDN).
-3. Then app integration for v0.1.1: manifest loader, JS plugin runtime,
+1. Commit and push `main`; confirm CI green. (Done: run 46488341310.)
+2. Start app integration for v0.1.1: manifest loader, JS plugin runtime,
    storage/fetch shims, cookie jar, source lab, read a real chapter.
-4. Add scheduled domain monitoring workflow if `probe.yml` is not enough
+3. Add scheduled domain monitoring workflow if `probe.yml` is not enough
    (`domains` already runs inside it).
 
 ## App integration notes (v0.1.1)
