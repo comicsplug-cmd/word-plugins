@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "anchors": [
+    { "id": "xianxia", "label": "Xianxia", "synonyms": ["cultivation", "xuanhuan"] },
+    { "id": "wuxia", "label": "Wuxia", "synonyms": ["martial arts", "jianghu"] },
+    { "id": "action", "label": "Action", "synonyms": [] },
+    { "id": "comedy", "label": "Comedy", "synonyms": ["humor", "humour"] },
+    { "id": "fantasy", "label": "Fantasy", "synonyms": ["magical realism"] },
+    { "id": "scifi", "label": "Sci-Fi", "synonyms": ["science fiction", "sci-fi", "sci fi"] },
+    { "id": "mystery", "label": "Mystery", "synonyms": ["detective", "case fic"] },
+    { "id": "urban", "label": "Urban", "synonyms": ["modern setting"] },
+    { "id": "romance", "label": "Romance", "synonyms": ["love story"] },
+    { "id": "drama", "label": "Drama", "synonyms": ["angst"] },
+    { "id": "history", "label": "History", "synonyms": ["historical", "alternate history"] },
+    { "id": "slice", "label": "Slice of Life", "synonyms": ["slice-of-life", "slice of life", "everyday life"] },
+    { "id": "adventure", "label": "Adventure", "synonyms": [] },
+    { "id": "isekai", "label": "Isekai", "synonyms": ["reincarnation", "transported to another world"] },
+    { "id": "horror", "label": "Horror", "synonyms": ["supernatural horror"] }
+  ],
+  "tags": [
+    { "id": "fanfiction", "label": "Fanfiction", "route": "fanfic" },
+    { "id": "harem", "label": "Harem", "synonyms": ["reverse harem"] },
+    { "id": "slow-burn", "label": "Slow Burn", "synonyms": ["slow burn"] },
+    { "id": "reincarnation", "label": "Reincarnation", "synonyms": ["rebirth"] },
+    { "id": "system", "label": "System", "synonyms": ["system apocalypse"] },
+    { "id": "alternate-universe", "label": "Alternate Universe", "synonyms": ["au"] },
+    { "id": "fluff", "label": "Fluff", "synonyms": [] },
+    { "id": "hurt-comfort", "label": "Hurt/Comfort", "synonyms": ["hurt comfort"] },
+    { "id": "found-family", "label": "Found Family", "synonyms": ["found family"] },
+    { "id": "fandom-harry-potter", "label": "Harry Potter", "group": "fandom" },
+    { "id": "fandom-naruto", "label": "Naruto", "group": "fandom" },
+    { "id": "fandom-my-hero-academia", "label": "My Hero Academia", "group": "fandom" },
+    { "id": "fandom-worm", "label": "Worm", "group": "fandom" },
+    { "id": "unsorted", "label": "Unsorted", "synonyms": [] }
+  ]
+}
