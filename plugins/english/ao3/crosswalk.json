@@ -2,11 +2,12 @@
   "pluginId": "ao3",
   "match": { "caseInsensitive": true, "trim": true },
   "rules": [
+    { "raw": "Fanfiction", "tags": ["fanfiction"] },
     { "raw": "Romance", "anchors": ["romance"] },
     { "raw": ["Angst", "Drama"], "anchors": ["drama"] },
     { "raw": ["Fluff", "Humor"], "tags": ["fluff"] },
     { "raw": "Hurt/Comfort", "tags": ["hurt-comfort"] },
     { "raw": "Alternate Universe", "tags": ["alternate-universe"] },
-    { "raw": "*", "tags": ["fanfiction", "unsorted"] }
+    { "raw": "*", "tags": ["unsorted"] }
   ]
 }
