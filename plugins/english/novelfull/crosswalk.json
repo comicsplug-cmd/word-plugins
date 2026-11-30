@@ -1,0 +1,19 @@
+{
+  "pluginId": "novelfull",
+  "match": { "caseInsensitive": true, "trim": true },
+  "rules": [
+    { "raw": ["Action", "Adventure"], "anchors": ["action", "adventure"] },
+    { "raw": ["Comedy", "Humour", "Humor"], "anchors": ["comedy"] },
+    { "raw": ["Fantasy", "Magical"], "anchors": ["fantasy"] },
+    { "raw": ["Sci-Fi", "Science Fiction"], "anchors": ["scifi"] },
+    { "raw": ["Mystery", "Detective"], "anchors": ["mystery"] },
+    { "raw": ["Urban", "Modern"], "anchors": ["urban"] },
+    { "raw": ["Romance", "Love"], "anchors": ["romance"] },
+    { "raw": ["Drama", "Tragedy"], "anchors": ["drama"] },
+    { "raw": ["Historical", "History"], "anchors": ["history"] },
+    { "raw": ["Slice of Life", "Slice-of-Life"], "anchors": ["slice"] },
+    { "raw": ["Horror", "Supernatural Horror"], "anchors": ["horror"] },
+    { "raw": ["Harem", "Reverse Harem"], "tags": ["harem"] },
+    { "raw": "*", "tags": ["unsorted"] }
+  ]
+}
