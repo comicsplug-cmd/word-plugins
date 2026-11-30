@@ -1,0 +1,12 @@
+{
+  "name": "word-probe",
+  "private": true,
+  "type": "module",
+  "description": "Headless LNReader plugin runner for the WORD source probe",
+  "dependencies": {
+    "cheerio": "1.0.0",
+    "dayjs": "^1.11.13",
+    "htmlparser2": "^10.0.0",
+    "urlencode": "^2.0.0"
+  }
+}

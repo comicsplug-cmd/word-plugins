@@ -1,0 +1,23 @@
+{
+  "pluginId": "novelbin",
+  "match": { "caseInsensitive": true, "trim": true },
+  "rules": [
+    { "raw": "Xianxia", "anchor": "xianxia", "weight": 100 },
+    { "raw": "Cultivation", "anchor": "xianxia", "weight": 100, "tags": ["cultivation"] },
+    { "raw": "Wuxia", "anchor": "wuxia", "weight": 95 },
+    { "raw": "Martial Arts", "anchor": "wuxia", "weight": 95, "tags": ["martial-arts"] },
+    { "raw": "Isekai", "anchor": "isekai", "weight": 90 },
+    { "raw": "Action", "anchor": "action", "weight": 80 },
+    { "raw": "Adventure", "anchor": "adventure", "weight": 75 },
+    { "raw": "Fantasy", "anchor": "fantasy", "weight": 70 },
+    { "raw": ["Sci-Fi", "Science Fiction"], "anchor": "scifi", "weight": 65 },
+    { "raw": "Mystery", "anchor": "mystery", "weight": 60 },
+    { "raw": "Horror", "anchor": "horror", "weight": 60 },
+    { "raw": "Romance", "anchor": "romance", "weight": 55 },
+    { "raw": "Drama", "anchor": "drama", "weight": 50 },
+    { "raw": "Comedy", "anchor": "comedy", "weight": 30 },
+    { "raw": "Eastern", "anchor": "xianxia", "weight": 40, "tags": ["eastern"] },
+    { "raw": "Fanfiction", "tags": ["fanfiction"] },
+    { "raw": "*", "tags": ["unsorted"] }
+  ]
+}

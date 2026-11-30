@@ -1,0 +1,12 @@
+# WORD Plugins
+
+The WORD source toolchain and Word-authored crosswalks are MIT licensed.
+
+Imported source bundles are derived from
+[LNReader/lnreader-plugins](https://github.com/LNReader/lnreader-plugins),
+which is MIT licensed. Each imported source keeps a `NOTICE` file recording its
+upstream path and version. Upstream copyright remains with the original plugin
+authors.
+
+The LNReader plugin API, type definitions and runtime shims are used for
+compatibility. WORD does not claim authorship of imported plugin code.

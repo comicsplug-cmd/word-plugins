@@ -1,0 +1,19 @@
+{
+  "pluginId": "inkitt",
+  "match": { "caseInsensitive": true, "trim": true },
+  "rules": [
+    { "raw": "Action", "anchor": "action", "weight": 80 },
+    { "raw": "Adventure", "anchor": "adventure", "weight": 75 },
+    { "raw": "Fantasy", "anchor": "fantasy", "weight": 70 },
+    { "raw": "Werewolf", "anchor": "fantasy", "weight": 70, "tags": ["werewolf"] },
+    { "raw": ["Sci-Fi", "Science Fiction"], "anchor": "scifi", "weight": 65 },
+    { "raw": "Mystery", "anchor": "mystery", "weight": 60 },
+    { "raw": "Horror", "anchor": "horror", "weight": 60 },
+    { "raw": "Romance", "anchor": "romance", "weight": 55 },
+    { "raw": "Billionaire", "anchor": "romance", "weight": 55, "tags": ["billionaire"] },
+    { "raw": "Drama", "anchor": "drama", "weight": 50 },
+    { "raw": "Comedy", "anchor": "comedy", "weight": 30 },
+    { "raw": "Fanfiction", "tags": ["fanfiction"] },
+    { "raw": "*", "tags": ["unsorted"] }
+  ]
+}

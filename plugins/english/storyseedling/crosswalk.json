@@ -1,0 +1,22 @@
+{
+  "pluginId": "storyseedling",
+  "match": { "caseInsensitive": true, "trim": true },
+  "rules": [
+    { "raw": ["Xianxia", "Cultivation"], "anchor": "xianxia", "weight": 100, "tags": ["cultivation"] },
+    { "raw": "Wuxia", "anchor": "wuxia", "weight": 95 },
+    { "raw": "Isekai", "anchor": "isekai", "weight": 90 },
+    { "raw": "Action", "anchor": "action", "weight": 80 },
+    { "raw": "Adventure", "anchor": "adventure", "weight": 75 },
+    { "raw": "Fantasy", "anchor": "fantasy", "weight": 70 },
+    { "raw": "Mystery", "anchor": "mystery", "weight": 60 },
+    { "raw": "Supernatural", "anchor": "fantasy", "weight": 60, "tags": ["supernatural"] },
+    { "raw": "Romance", "anchor": "romance", "weight": 55 },
+    { "raw": "Drama", "anchor": "drama", "weight": 50 },
+    { "raw": "Historical", "anchor": "history", "weight": 45 },
+    { "raw": "Comedy", "anchor": "comedy", "weight": 30 },
+    { "raw": "Josei", "tags": ["josei"] },
+    { "raw": "Shoujo Ai", "tags": ["shoujo-ai"] },
+    { "raw": "Fanfiction", "tags": ["fanfiction"] },
+    { "raw": "*", "tags": ["unsorted"] }
+  ]
+}

@@ -1,0 +1,36 @@
+id = "wuxiaworld"
+name = "Wuxia World"
+version = "0.6.0"
+language = "en"
+site = "https://www.wuxiaworld.com/"
+bundle = "bundle.js"
+tier = "a"
+enabled_by_default = true
+requires_cookies = false
+rate_limit_ms = 750
+word_metadata = false
+needs_verification = false
+verification_hint = ""
+challenge_markers = [
+    "just a moment...",
+    "attention required! | cloudflare",
+    "enable javascript and cookies to continue",
+    "checking your browser",
+    "verify you are human",
+    "cf-chl",
+    "cf_chl",
+    "anubis",
+    "bot verification",
+    "access denied",
+    "you are being redirected...",
+    "one moment...",
+    "unusual traffic",
+]
+
+[probe]
+queries = ["cultivation", "martial", "immortal"]
+
+[attribution]
+source = "LNReader plugins"
+license = "MIT"
+upstream = "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/wuxiaworld.js"

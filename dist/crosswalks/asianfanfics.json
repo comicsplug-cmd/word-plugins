@@ -1,0 +1,24 @@
+{
+  "pluginId": "asianfanfics",
+  "match": { "caseInsensitive": true, "trim": true },
+  "rules": [
+    { "raw": "Fanfiction", "tags": ["fanfiction"] },
+    { "raw": "Action", "anchor": "action", "weight": 80 },
+    { "raw": "Adventure", "anchor": "adventure", "weight": 75 },
+    { "raw": "Fantasy", "anchor": "fantasy", "weight": 70 },
+    { "raw": "Mystery", "anchor": "mystery", "weight": 60 },
+    { "raw": "Horror", "anchor": "horror", "weight": 60 },
+    { "raw": "Supernatural", "anchor": "fantasy", "weight": 60, "tags": ["supernatural"] },
+    { "raw": "Romance", "anchor": "romance", "weight": 55 },
+    { "raw": "Drama", "anchor": "drama", "weight": 50 },
+    { "raw": "Angst", "anchor": "drama", "weight": 50, "tags": ["angst"] },
+    { "raw": "Tragedy", "anchor": "drama", "weight": 50, "tags": ["tragedy"] },
+    { "raw": "Hurt/Comfort", "anchor": "drama", "weight": 50, "tags": ["hurt-comfort"] },
+    { "raw": "Comedy", "anchor": "comedy", "weight": 30 },
+    { "raw": "Fluff", "anchor": "comedy", "weight": 30, "tags": ["fluff"] },
+    { "raw": "Alternate Universe", "tags": ["alternate-universe"] },
+    { "raw": "EXO", "tags": ["fandom-exo"] },
+    { "raw": "BTS", "tags": ["fandom-bts"] },
+    { "raw": "*", "tags": ["unsorted"] }
+  ]
+}

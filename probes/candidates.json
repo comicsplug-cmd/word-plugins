@@ -1,0 +1,102 @@
+[
+  {
+    "id": "scribblehub",
+    "queries": ["reincarnation", "system", "villainess"]
+  },
+  {
+    "id": "royalroad",
+    "queries": ["dungeon", "cultivation", "magic"]
+  },
+  {
+    "id": "archiveofourown",
+    "queries": ["harry potter", "dragon", "coffee shop"]
+  },
+  {
+    "id": "asianfanfics",
+    "queries": ["exo", "bts", "fantasy"]
+  },
+  {
+    "id": "inkitt",
+    "queries": ["werewolf", "romance", "billionaire"]
+  },
+  {
+    "id": "storyseedling",
+    "queries": ["fantasy", "romance", "system"]
+  },
+  {
+    "id": "readfanfic",
+    "queries": ["harry potter", "twilight", "naruto"]
+  },
+  {
+    "id": "lightnovelworld",
+    "queries": ["reincarnation", "sword", "magic"]
+  },
+  {
+    "id": "lightnovelpubvip",
+    "queries": ["cultivation", "magic", "system"]
+  },
+  {
+    "id": "webnovelworld",
+    "queries": ["cultivation", "magic", "system"]
+  },
+  {
+    "id": "novelbin",
+    "queries": ["cultivation", "reborn", "system"]
+  },
+  {
+    "id": "novelbuddy",
+    "queries": ["cultivation", "magic", "system"]
+  },
+  {
+    "id": "novelfull",
+    "queries": ["cultivation", "magic", "reborn"]
+  },
+  {
+    "id": "readnovelfull",
+    "queries": ["cultivation", "magic", "reborn"]
+  },
+  {
+    "id": "allnovel",
+    "queries": ["cultivation", "magic", "reborn"]
+  },
+  {
+    "id": "FWN.com",
+    "queries": ["cultivation", "magic", "reborn"]
+  },
+  {
+    "id": "novelhall",
+    "queries": ["cultivation", "magic", "system"]
+  },
+  {
+    "id": "novelhi",
+    "queries": ["cultivation", "magic", "system"]
+  },
+  {
+    "id": "novelcool",
+    "queries": ["cultivation", "magic", "system"]
+  },
+  {
+    "id": "novelarchive",
+    "queries": ["cultivation", "magic", "system"]
+  },
+  {
+    "id": "novelarrow",
+    "queries": ["cultivation", "magic", "system"]
+  },
+  {
+    "id": "ranobes",
+    "queries": ["cultivation", "magic", "system"]
+  },
+  {
+    "id": "mtlnovel",
+    "queries": ["cultivation", "magic", "system"]
+  },
+  {
+    "id": "webnovel",
+    "queries": ["cultivation", "magic", "system"]
+  },
+  {
+    "id": "wuxiaworld",
+    "queries": ["cultivation", "martial", "immortal"]
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/comicsplug-cmd/word-plugins/main/taxonomy/crosswalk.schema.json",
+  "title": "WORD source crosswalk",
+  "type": "object",
+  "required": ["pluginId", "rules"],
+  "additionalProperties": false,
+  "properties": {
+    "pluginId": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "match": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "caseInsensitive": { "type": "boolean", "default": true },
+        "trim": { "type": "boolean", "default": true }
+      }
+    },
+    "rules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["raw"],
+        "additionalProperties": false,
+        "properties": {
+          "raw": {
+            "oneOf": [
+              { "type": "string", "minLength": 1 },
+              { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } }
+            ]
+          },
+          "anchor": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "anchors": {
+            "type": "array",
+            "maxItems": 1,
+            "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+            "deprecated": true
+          },
+          "weight": { "type": "integer", "minimum": -1000, "maximum": 1000, "default": 0 },
+          "tags": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" } }
+        }
+      }
+    }
+  }
+}

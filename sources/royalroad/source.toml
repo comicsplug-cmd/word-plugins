@@ -1,0 +1,36 @@
+id = "royalroad"
+name = "Royal Road"
+version = "2.3.4"
+language = "en"
+site = "https://www.royalroad.com/"
+bundle = "bundle.js"
+tier = "b"
+enabled_by_default = true
+requires_cookies = true
+rate_limit_ms = 1500
+word_metadata = false
+needs_verification = true
+verification_hint = "Royal Road uses an Anubis proof-of-work check. Open the source in the in-app WebView once, then retry."
+challenge_markers = [
+    "just a moment...",
+    "attention required! | cloudflare",
+    "enable javascript and cookies to continue",
+    "checking your browser",
+    "verify you are human",
+    "cf-chl",
+    "cf_chl",
+    "anubis",
+    "bot verification",
+    "access denied",
+    "you are being redirected...",
+    "one moment...",
+    "unusual traffic",
+]
+
+[probe]
+queries = ["dungeon", "cultivation", "magic"]
+
+[attribution]
+source = "LNReader plugins"
+license = "MIT"
+upstream = "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/royalroad.js"

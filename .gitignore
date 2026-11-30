@@ -1,4 +1,4 @@
-target/
-.dist/
+/target/
 node_modules/
 *.log
+dist/sources.verify.json

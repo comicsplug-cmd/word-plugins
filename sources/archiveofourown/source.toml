@@ -1,0 +1,36 @@
+id = "archiveofourown"
+name = "Archive Of Our Own"
+version = "1.1.0"
+language = "en"
+site = "https://archiveofourown.org/"
+bundle = "bundle.js"
+tier = "b"
+enabled_by_default = true
+requires_cookies = true
+rate_limit_ms = 1500
+word_metadata = false
+needs_verification = true
+verification_hint = "Archive of Our Own may ask for an adult-content acknowledgement or a Cloudflare check. Open the source in the in-app WebView to set cookies."
+challenge_markers = [
+    "just a moment...",
+    "attention required! | cloudflare",
+    "enable javascript and cookies to continue",
+    "checking your browser",
+    "verify you are human",
+    "cf-chl",
+    "cf_chl",
+    "anubis",
+    "bot verification",
+    "access denied",
+    "you are being redirected...",
+    "one moment...",
+    "unusual traffic",
+]
+
+[probe]
+queries = ["harry potter", "dragon", "coffee shop"]
+
+[attribution]
+source = "LNReader plugins"
+license = "MIT"
+upstream = "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/ao3.js"
