@@ -1,7 +1,7 @@
 # WORD Plugins — Handover
 
 > Keep this file current. It is the first thing a new session should read.
-> Last updated: 2026-11-30
+> Last updated: 2026-12-01
 
 ## What this repository is
 
@@ -99,7 +99,7 @@ Latest local probe (2026-11-30):
 | id | name | tier | probe |
 | --- | --- | --- | --- |
 | storyseedling | StorySeedling | a | ready (12 results, 43 ch, 8306 chars) |
-| novelbin | Novel Bin | a | ready (50 results, 330 ch, 9791 chars) |
+| novelbin | Novel Bin | a | ready (patched 3.0.3: `tocIndex` fallback) |
 | novelarchive | Novel Archive | a | degraded (chapter is 1 paragraph) |
 | wuxiaworld | Wuxia World | a | ready (5 results, 2276 ch, 9516 chars) |
 | archiveofourown | Archive of Our Own | b | gated, `needsVerification` |
@@ -111,6 +111,14 @@ Latest local probe (2026-11-30):
 `degraded` means the pipeline works but the chapter body is thin; it is still a
 valid source. `gated` means the site served a challenge; the bundle is shipped
 and the app must offer WebView verification.
+
+### Upstream drift
+
+Novel Bin's API changed `chapter.index` to `chapter.tocIndex`. Upstream 3.0.2
+still reads `index`, so `sources/novelbin/bundle.js` carries a WORD 3.0.3 patch:
+chapter paths and legacy lookups accept `tocIndex` first, then `index`. When an
+upstream bundle is re-imported, re-apply or drop the patch after checking the live
+API. Record any patch in `source.toml` under `[attribution] patched`.
 
 Do not add hundreds of sources. Add a source only after a probe or a clear
 curation reason, and add its crosswalk in the same change.

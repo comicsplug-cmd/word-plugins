@@ -1,6 +1,6 @@
 id = "novelbin"
 name = "Novel Bin"
-version = "3.0.2"
+version = "3.0.3"
 language = "en"
 site = "https://novelbin.xyz/"
 bundle = "bundle.js"
@@ -34,3 +34,6 @@ queries = ["cultivation", "reborn", "system"]
 source = "LNReader plugins"
 license = "MIT"
 upstream = "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/novelbin.js"
+# WORD patch 3.0.3: upstream reads `chapter.index`, but the API now returns
+# `chapter.tocIndex`. Chapter paths and legacy index lookups accept both.
+patched = "tocIndex fallback (2026-12-01)"
