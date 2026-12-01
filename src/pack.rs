@@ -35,7 +35,7 @@ pub struct BuildArgs {
     pub base_url: String,
 
     /// Pack version written to the manifest.
-    #[arg(long, default_value = "0.2.0")]
+    #[arg(long, default_value = "0.2.1")]
     pub pack_version: String,
 }
 

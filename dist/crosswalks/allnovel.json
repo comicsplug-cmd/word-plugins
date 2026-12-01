@@ -1,0 +1,185 @@
+{
+  "pluginId": "allnovel",
+  "match": {
+    "caseInsensitive": true,
+    "trim": true
+  },
+  "rules": [
+    {
+      "raw": [
+        "Xianxia",
+        "Cultivation"
+      ],
+      "anchor": "xianxia",
+      "weight": 100,
+      "tags": [
+        "cultivation"
+      ]
+    },
+    {
+      "raw": [
+        "Wuxia",
+        "Martial Arts"
+      ],
+      "anchor": "wuxia",
+      "weight": 95,
+      "tags": [
+        "martial-arts"
+      ]
+    },
+    {
+      "raw": "Isekai",
+      "anchor": "isekai",
+      "weight": 90
+    },
+    {
+      "raw": "Action",
+      "anchor": "action",
+      "weight": 80
+    },
+    {
+      "raw": "Adventure",
+      "anchor": "adventure",
+      "weight": 75
+    },
+    {
+      "raw": [
+        "Fantasy",
+        "Magic"
+      ],
+      "anchor": "fantasy",
+      "weight": 70
+    },
+    {
+      "raw": [
+        "Sci-fi",
+        "Science Fiction",
+        "Sci Fi"
+      ],
+      "anchor": "scifi",
+      "weight": 68
+    },
+    {
+      "raw": "Mystery",
+      "anchor": "mystery",
+      "weight": 60
+    },
+    {
+      "raw": "Horror",
+      "anchor": "horror",
+      "weight": 60
+    },
+    {
+      "raw": "Romance",
+      "anchor": "romance",
+      "weight": 55
+    },
+    {
+      "raw": "Drama",
+      "anchor": "drama",
+      "weight": 50
+    },
+    {
+      "raw": [
+        "Historical",
+        "History"
+      ],
+      "anchor": "history",
+      "weight": 45
+    },
+    {
+      "raw": [
+        "Urban",
+        "Modern life"
+      ],
+      "anchor": "urban",
+      "weight": 40
+    },
+    {
+      "raw": [
+        "Slice of life",
+        "School life"
+      ],
+      "anchor": "slice",
+      "weight": 35
+    },
+    {
+      "raw": "Comedy",
+      "anchor": "comedy",
+      "weight": 30
+    },
+    {
+      "raw": "Tragedy",
+      "anchor": "drama",
+      "weight": 50,
+      "tags": [
+        "tragedy"
+      ]
+    },
+    {
+      "raw": [
+        "Fan-fic",
+        "Fan-fiction",
+        "Fanfiction"
+      ],
+      "tags": [
+        "fanfiction"
+      ]
+    },
+    {
+      "raw": "Harem",
+      "tags": [
+        "harem"
+      ]
+    },
+    {
+      "raw": "Reincarnation",
+      "tags": [
+        "reincarnation"
+      ]
+    },
+    {
+      "raw": "System",
+      "tags": [
+        "system"
+      ]
+    },
+    {
+      "raw": [
+        "Alternate Universe",
+        "AU"
+      ],
+      "tags": [
+        "alternate-universe"
+      ]
+    },
+    {
+      "raw": "LitRPG",
+      "tags": [
+        "litrpg"
+      ]
+    },
+    {
+      "raw": "Josei",
+      "tags": [
+        "josei"
+      ]
+    },
+    {
+      "raw": [
+        "Shoujo Ai",
+        "Shoujo-ai",
+        "Yuri"
+      ],
+      "tags": [
+        "shoujo-ai"
+      ]
+    },
+    {
+      "raw": "*",
+      "tags": [
+        "unsorted"
+      ]
+    }
+  ]
+}
