@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "packVersion": "0.2.1",
-  "generatedAt": "2026-12-01T04:05:38Z",
+  "generatedAt": "2026-12-01T04:10:14Z",
   "taxonomyVersion": "1",
   "baseUrl": "https://raw.githubusercontent.com/comicsplug-cmd/word-plugins/main/dist",
   "taxonomy": {
@@ -203,13 +203,13 @@
     {
       "id": "novelbin",
       "name": "Novel Bin",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "language": "en",
       "site": "https://novelbin.xyz/",
       "bundle": "bundles/novelbin.js",
       "bundleUrl": "https://raw.githubusercontent.com/comicsplug-cmd/word-plugins/main/dist/bundles/novelbin.js",
-      "sha256": "d89eaab5fb5cd43d7195b0559f7930b3fc3400329acb2a6c634a5ad79a17afed",
-      "size": 9285,
+      "sha256": "270b3f170d9a7038653abed031f9c0aa5179f8f5c676f806edc2f091e1e4229c",
+      "size": 9405,
       "crosswalkUrl": "https://raw.githubusercontent.com/comicsplug-cmd/word-plugins/main/dist/crosswalks/novelbin.json",
       "crosswalkSha256": "61a68062b2383aac0073381eafb59b9c5fb932f06bb2ad1d62b2d73af4ba5ada",
       "tier": "a",
