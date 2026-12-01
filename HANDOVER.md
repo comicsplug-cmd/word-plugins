@@ -1,7 +1,7 @@
 # WORD Plugins — Handover
 
 > Keep this file current. It is the first thing a new session should read.
-> Last updated: 2026-11-30
+> Last updated: 2026-12-01
 
 ## What this repository is
 
