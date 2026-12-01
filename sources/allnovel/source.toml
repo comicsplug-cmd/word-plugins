@@ -6,11 +6,11 @@ site = "https://novelfull.com/"
 bundle = "bundle.js"
 tier = "b"
 enabled_by_default = true
-requires_cookies = false
+requires_cookies = true
 rate_limit_ms = 1200
 word_metadata = false
-needs_verification = false
-verification_hint = ""
+needs_verification = true
+verification_hint = "The GitHub Actions probe received HTTP 403 with a Cloudflare challenge. Open AllNovel in the in-app WebView to complete verification, then retry."
 challenge_markers = ["just a moment...","attention required! | cloudflare","enable javascript and cookies to continue","checking your browser","verify you are human","cf-chl","cf_chl","anubis","bot verification","access denied","you are being redirected...","one moment...","unusual traffic"]
 
 [probe]
