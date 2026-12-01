@@ -32,6 +32,14 @@ jobs:
       - name: Probe curated sources
         continue-on-error: true
         run: cargo run -q --release -- probe --sources sources --timeout-secs 90 --concurrency 2
+      - name: Report new source probe details
+        if: always()
+        run: |
+          if [ -f matrix/latest.json ]; then
+            jq -c '.results[] | select(.id == "novelfire" or .id == "allnovel" or .id == "novelping") | {id, name, status, statusReason, siteCheck, search, novel, chapter, errors, notes}' matrix/latest.json
+          else
+            echo "probe report not generated"
+          fi
       - name: Check source domains
         continue-on-error: true
         run: cargo run -q --release -- domains
