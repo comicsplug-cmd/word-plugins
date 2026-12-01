@@ -72,7 +72,7 @@ npm ci --prefix probes
 - The consolidation to the JS-runtime + Rust-toolchain design is complete and
   the full pipeline is green locally and in CI:
   `fmt`, `clippy -D warnings`, `test` (10 taxonomy tests), `validate`,
-  `probe`, `build`, `verify` (19 assets).
+  `probe`, `build`, `verify` (25 assets).
 - Public pack base URL (verified HTTP 200, no auth):
   `https://raw.githubusercontent.com/comicsplug-cmd/word-plugins/main/dist`
   - manifest: `.../dist/sources.manifest.json`
