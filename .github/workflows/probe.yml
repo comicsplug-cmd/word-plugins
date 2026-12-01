@@ -1,6 +1,13 @@
 name: Probe
 
 on:
+  pull_request:
+    paths:
+      - "sources/**"
+      - "plugins/**"
+      - "probes/**"
+      - "src/**"
+      - ".github/workflows/probe.yml"
   workflow_dispatch:
   schedule:
     - cron: "0 4 * * *"
