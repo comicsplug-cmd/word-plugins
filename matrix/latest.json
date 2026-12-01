@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T18:46:15Z",
+  "generatedAt": "2026-12-01T03:58:29.1241657Z",
   "manifestUrl": "sources",
   "summary": {
-    "total": 9,
+    "total": 12,
     "ready": 3,
-    "gated": 5,
+    "gated": 8,
     "empty": 0,
     "degraded": 1,
     "unreachable": 0,
@@ -646,6 +646,90 @@
       ]
     },
     {
+      "id": "allnovel",
+      "name": "AllNovel",
+      "status": "gated",
+      "statusReason": "site returned a challenge, rate-limit or access-denied page",
+      "siteCheck": {
+        "ok": false,
+        "status": 403,
+        "finalUrl": "https://novelfull.com/",
+        "redirected": false,
+        "title": "Just a moment...",
+        "markers": [
+          "just a moment...",
+          "enable javascript and cookies to continue",
+          "cf_chl",
+          "cloudflare"
+        ],
+        "error": null,
+        "latencyMs": 158
+      },
+      "search": {
+        "ok": false,
+        "queries": [
+          {
+            "query": "cultivation",
+            "count": 0,
+            "latencyMs": 48,
+            "error": "Could not reach site ('403') try to open in webview."
+          },
+          {
+            "query": "romance",
+            "count": 0,
+            "latencyMs": 3060,
+            "error": "Could not reach site ('403') try to open in webview."
+          },
+          {
+            "query": "system",
+            "count": 0,
+            "latencyMs": 3038,
+            "error": "Could not reach site ('403') try to open in webview."
+          }
+        ],
+        "results": [],
+        "error": "Could not reach site ('403') try to open in webview."
+      },
+      "novel": {
+        "ok": false,
+        "name": null,
+        "author": null,
+        "status": null,
+        "genres": null,
+        "summaryLength": 0,
+        "chapterCount": 0,
+        "chapters": [],
+        "word": null,
+        "error": null
+      },
+      "chapter": {
+        "ok": false,
+        "htmlLength": 0,
+        "textLength": 0,
+        "paragraphs": 0,
+        "sample": null,
+        "error": null
+      },
+      "errors": [],
+      "notes": [
+        "search did not complete",
+        "novel metadata unavailable",
+        "site check failed; plugin result was used"
+      ],
+      "site": "https://novelfull.com/",
+      "bundleUrl": "",
+      "plugin": {
+        "id": "allnovel",
+        "name": "AllNovel",
+        "version": "2.3.6",
+        "site": "https://novelfull.com/"
+      },
+      "taxonomy": null,
+      "network": [],
+      "latencyMs": 6304,
+      "checkedAt": "2026-12-01T03:56:50.2354709Z"
+    },
+    {
       "id": "archiveofourown",
       "name": "Archive Of Our Own",
       "site": "https://archiveofourown.org/",
@@ -1024,6 +1108,174 @@
       "notes": [
         "site check failed; plugin result was used"
       ]
+    },
+    {
+      "id": "novelfire",
+      "name": "Novel Fire",
+      "status": "gated",
+      "statusReason": "site returned a challenge, rate-limit or access-denied page",
+      "siteCheck": {
+        "ok": false,
+        "status": 403,
+        "finalUrl": "https://novelfire.net/",
+        "redirected": false,
+        "title": "Just a moment...",
+        "markers": [
+          "just a moment...",
+          "enable javascript and cookies to continue",
+          "cf_chl",
+          "cloudflare"
+        ],
+        "error": null,
+        "latencyMs": 115
+      },
+      "search": {
+        "ok": false,
+        "queries": [
+          {
+            "query": "cultivation",
+            "count": 0,
+            "latencyMs": 48,
+            "error": "Cloudflare is blocking requests. Try again later. | 403 | Cloudflare is blocking requests. Try again later."
+          },
+          {
+            "query": "romance",
+            "count": 0,
+            "latencyMs": 48,
+            "error": "Cloudflare is blocking requests. Try again later. | 403 | Cloudflare is blocking requests. Try again later."
+          },
+          {
+            "query": "system",
+            "count": 0,
+            "latencyMs": 38,
+            "error": "Cloudflare is blocking requests. Try again later. | 403 | Cloudflare is blocking requests. Try again later."
+          }
+        ],
+        "results": [],
+        "error": "Cloudflare is blocking requests. Try again later. | 403 | Cloudflare is blocking requests. Try again later."
+      },
+      "novel": {
+        "ok": false,
+        "name": null,
+        "author": null,
+        "status": null,
+        "genres": null,
+        "summaryLength": 0,
+        "chapterCount": 0,
+        "chapters": [],
+        "word": null,
+        "error": null
+      },
+      "chapter": {
+        "ok": false,
+        "htmlLength": 0,
+        "textLength": 0,
+        "paragraphs": 0,
+        "sample": null,
+        "error": null
+      },
+      "errors": [],
+      "notes": [
+        "search did not complete",
+        "novel metadata unavailable",
+        "site check failed; plugin result was used"
+      ],
+      "site": "https://novelfire.net/",
+      "bundleUrl": "",
+      "plugin": {
+        "id": "novelfire",
+        "name": "Novel Fire",
+        "version": "1.4.8",
+        "site": "https://novelfire.net/"
+      },
+      "taxonomy": null,
+      "network": [],
+      "latencyMs": 249,
+      "checkedAt": "2026-12-01T03:56:57.0816297Z"
+    },
+    {
+      "id": "novelping",
+      "name": "Novel Ping",
+      "status": "gated",
+      "statusReason": "site returned a challenge, rate-limit or access-denied page",
+      "siteCheck": {
+        "ok": false,
+        "status": 403,
+        "finalUrl": "https://novelping.com/",
+        "redirected": false,
+        "title": "Just a moment...",
+        "markers": [
+          "just a moment...",
+          "enable javascript and cookies to continue",
+          "cf_chl",
+          "cloudflare"
+        ],
+        "error": null,
+        "latencyMs": 117
+      },
+      "search": {
+        "ok": false,
+        "queries": [
+          {
+            "query": "cultivation",
+            "count": 0,
+            "latencyMs": 38,
+            "error": "Could not reach site ('403') try to open in webview."
+          },
+          {
+            "query": "romance",
+            "count": 0,
+            "latencyMs": 3036,
+            "error": "Could not reach site ('403') try to open in webview."
+          },
+          {
+            "query": "system",
+            "count": 0,
+            "latencyMs": 3046,
+            "error": "Could not reach site ('403') try to open in webview."
+          }
+        ],
+        "results": [],
+        "error": "Could not reach site ('403') try to open in webview."
+      },
+      "novel": {
+        "ok": false,
+        "name": null,
+        "author": null,
+        "status": null,
+        "genres": null,
+        "summaryLength": 0,
+        "chapterCount": 0,
+        "chapters": [],
+        "word": null,
+        "error": null
+      },
+      "chapter": {
+        "ok": false,
+        "htmlLength": 0,
+        "textLength": 0,
+        "paragraphs": 0,
+        "sample": null,
+        "error": null
+      },
+      "errors": [],
+      "notes": [
+        "search did not complete",
+        "novel metadata unavailable",
+        "site check failed; plugin result was used"
+      ],
+      "site": "https://novelping.com/",
+      "bundleUrl": "",
+      "plugin": {
+        "id": "novelping",
+        "name": "Novel Ping",
+        "version": "2.3.4",
+        "site": "https://novelping.com/"
+      },
+      "taxonomy": null,
+      "network": [],
+      "latencyMs": 6237,
+      "checkedAt": "2026-12-01T03:57:04.6298471Z"
     },
     {
       "id": "royalroad",
