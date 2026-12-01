@@ -82,19 +82,19 @@ npm ci --prefix probes
 - `crates/plugin-api`, `crates/sources`, `crates/registry`, `crates/wp-cli`
   have been removed. `src/` and `probes/` came from the local `word-sources`
   scaffold.
-- All nine curated bundles are imported into `sources/<id>/` with
+- All twelve curated bundles are imported into `sources/<id>/` with
   `source.toml` + `bundle.js` + `NOTICE`.
 - `dist/` is generated and committed: `sources.manifest.json`,
   `sources.manifest.sha256`, `taxonomy.json`, `bundles/*.js` and
   `crosswalks/*.json` (manifest schema 2).
-- `matrix/latest.json` holds the latest local probe evidence.
+- `matrix/latest.json` holds per-source probe evidence. The three additions were checked by GitHub Actions on 2026-12-01 and each returned a Cloudflare 403 challenge; their latest rows are marked `gated`.
 - CI is rewritten for the new workspace (`ci.yml`, `probe.yml`).
 - GitHub repo is public and CI is green. Raw `dist` URLs are fetchable
   unauthenticated; the app can consume the pack directly.
 
 ## Source plan
 
-Latest local probe (2026-11-30):
+Latest per-source probe evidence (original sources checked 2026-11-30; additions checked from GitHub Actions 2026-12-01):
 
 | id | name | tier | probe |
 | --- | --- | --- | --- |
@@ -107,6 +107,9 @@ Latest local probe (2026-11-30):
 | scribblehub | Scribble Hub | b | gated, `needsVerification` |
 | asianfanfics | Asianfanfics | c | gated, `needsVerification` |
 | inkitt | Inkitt | c | gated (10 results), `needsVerification` |
+| allnovel | AllNovel | b | gated, Cloudflare 403; `needsVerification` |
+| novelfire | Novel Fire | b | gated, Cloudflare 403; `needsVerification` |
+| novelping | Novel Ping | b | gated, Cloudflare 403; `needsVerification` |
 
 `degraded` means the pipeline works but the chapter body is thin; it is still a
 valid source. `gated` means the site served a challenge; the bundle is shipped
