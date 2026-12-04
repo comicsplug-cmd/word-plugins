@@ -15,6 +15,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: probe-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   probe:
     runs-on: ubuntu-latest
@@ -47,7 +51,59 @@ jobs:
         if: always()
         with:
           name: source-health
-          path: |
-            matrix/latest.json
-            matrix/domains.json
+          path: matrix
           if-no-files-found: warn
+
+  # Scheduled runs are the update channel: a source that recovers or breaks must
+  # reach the app through the manifest, not through an APK release. Rebuild the
+  # pack from the fresh matrix and commit it back when the health state actually
+  # moved. Pull requests stay read-only.
+  persist:
+    needs: probe
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - uses: actions/download-artifact@v4
+        with:
+          name: source-health
+          path: matrix
+      - name: Fail if the probe produced no matrix
+        run: test -s matrix/latest.json
+      - name: Rebuild the pack from the fresh matrix
+        run: cargo run -q --release -- build
+      - name: Verify the rebuilt assets
+        run: cargo run -q --release -- verify --local-root dist
+      - name: Compare health state with the committed pack
+        id: health
+        run: |
+          # Only id, status and needsVerification are contractual for the app.
+          # statusReason embeds live counts (chapters, characters) that drift on
+          # every run, so including it would commit daily noise.
+          signature() {
+            jq -r '.sources[] | "\(.id) \(.status) \(.needsVerification)"' "$1" | sort
+          }
+          git show HEAD:dist/sources.manifest.json > /tmp/committed.manifest.json
+          if [ "$(signature /tmp/committed.manifest.json)" = "$(signature dist/sources.manifest.json)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Source health is unchanged; nothing to commit."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "Source health moved:"
+            diff <(signature /tmp/committed.manifest.json) <(signature dist/sources.manifest.json) || true
+          fi
+      - name: Commit the refreshed pack
+        if: steps.health.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add matrix dist
+          git commit -m "Refresh source health from scheduled probe"
+          git push origin HEAD:main
