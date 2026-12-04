@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 2,
+  "checkedAt": "2026-12-04T15:03:18Z",
+  "sources": [
+    {
+      "id": "allnovel",
+      "name": "AllNovel",
+      "site": "https://novelfull.com/",
+      "ok": false,
+      "status": 403,
+      "finalUrl": "https://novelfull.com/",
+      "redirected": false,
+      "hostChanged": false,
+      "movedTo": null,
+      "title": "Just a moment...",
+      "markers": [
+        "just a moment...",
+        "enable javascript and cookies to continue",
+        "cf_chl",
+        "cloudflare"
+      ],
+      "moveCandidate": false,
+      "latencyMs": 43,
+      "error": null
+    },
+    {
+      "id": "archiveofourown",
+      "name": "Archive Of Our Own",
+      "site": "https://archiveofourown.org/",
+      "ok": true,
+      "status": 200,
+      "finalUrl": "https://archiveofourown.org/",
+      "redirected": false,
+      "hostChanged": false,
+      "movedTo": null,
+      "title": "Home | Archive of Our Own",
+      "markers": [],
+      "moveCandidate": false,
+      "latencyMs": 60,
+      "error": null
+    },
+    {
+      "id": "asianfanfics",
+      "name": "Asianfanfics",
+      "site": "https://www.asianfanfics.com/",
+      "ok": false,
+      "status": 403,
+      "finalUrl": "https://www.asianfanfics.com/",
+      "redirected": false,
+      "hostChanged": false,
+      "movedTo": null,
+      "title": "Just a moment...",
+      "markers": [
+        "just a moment...",
+        "enable javascript and cookies to continue",
+        "cf_chl",
+        "cloudflare"
+      ],
+      "moveCandidate": false,
+      "latencyMs": 137,
+      "error": null
+    },
+    {
+      "id": "inkitt",
+      "name": "Inkitt",
+      "site": "https://www.inkitt.com",
+      "ok": false,
+      "status": 403,
+      "finalUrl": "https://www.inkitt.com/",
+      "redirected": false,
+      "hostChanged": false,
+      "movedTo": null,
+      "title": "Just a moment...",
+      "markers": [
+        "just a moment...",
+        "enable javascript and cookies to continue",
+        "cf_chl",
+        "cloudflare"
+      ],
+      "moveCandidate": false,
+      "latencyMs": 41,
+      "error": null
+    },
+    {
+      "id": "novelarchive",
+      "name": "Novel Archive",
+      "site": "https://novelarchive.cc",
+      "ok": false,
+      "status": 403,
+      "finalUrl": "https://novelarchive.st/",
+      "redirected": true,
+      "hostChanged": true,
+      "movedTo": "https://novelarchive.st/",
+      "title": "Just a moment...",
+      "markers": [
+        "just a moment...",
+        "enable javascript and cookies to continue",
+        "cf_chl",
+        "cloudflare"
+      ],
+      "moveCandidate": false,
+      "latencyMs": 156,
+      "error": null
+    },
+    {
+      "id": "novelbin",
+      "name": "Novel Bin",
+      "site": "https://novelbin.xyz/",
+      "ok": false,
+      "status": 403,
+      "finalUrl": "https://novelbin.xyz/",
+      "redirected": false,
+      "hostChanged": false,
+      "movedTo": null,
+      "title": "Just a moment...",
+      "markers": [
+        "just a moment...",
+        "enable javascript and cookies to continue",
+        "cf_chl",
+        "cloudflare"
+      ],
+      "moveCandidate": false,
+      "latencyMs": 141,
+      "error": null
+    },
+    {
+      "id": "novelfire",
+      "name": "Novel Fire",
+      "site": "https://novelfire.net/",
+      "ok": false,
+      "status": 403,
+      "finalUrl": "https://novelfire.net/",
+      "redirected": false,
+      "hostChanged": false,
+      "movedTo": null,
+      "title": "Just a moment...",
+      "markers": [
+        "just a moment...",
+        "enable javascript and cookies to continue",
+        "cf_chl",
+        "cloudflare"
+      ],
+      "moveCandidate": false,
+      "latencyMs": 65,
+      "error": null
+    },
+    {
+      "id": "novelping",
+      "name": "Novel Ping",
+      "site": "https://novelping.com/",
+      "ok": false,
+      "status": 403,
+      "finalUrl": "https://novelping.com/",
+      "redirected": false,
+      "hostChanged": false,
+      "movedTo": null,
+      "title": "Just a moment...",
+      "markers": [
+        "just a moment...",
+        "enable javascript and cookies to continue",
+        "cf_chl",
+        "cloudflare"
+      ],
+      "moveCandidate": false,
+      "latencyMs": 109,
+      "error": null
+    },
+    {
+      "id": "royalroad",
+      "name": "Royal Road",
+      "site": "https://www.royalroad.com/",
+      "ok": false,
+      "status": 403,
+      "finalUrl": "https://www.royalroad.com/",
+      "redirected": false,
+      "hostChanged": false,
+      "movedTo": null,
+      "title": "Just a moment...",
+      "markers": [
+        "just a moment...",
+        "enable javascript and cookies to continue",
+        "cf_chl",
+        "cloudflare"
+      ],
+      "moveCandidate": false,
+      "latencyMs": 24,
+      "error": null
+    },
+    {
+      "id": "scribblehub",
+      "name": "Scribble Hub",
+      "site": "https://www.scribblehub.com/",
+      "ok": false,
+      "status": 403,
+      "finalUrl": "https://www.scribblehub.com/",
+      "redirected": false,
+      "hostChanged": false,
+      "movedTo": null,
+      "title": "Just a moment...",
+      "markers": [
+        "just a moment...",
+        "enable javascript and cookies to continue",
+        "cf_chl",
+        "cloudflare"
+      ],
+      "moveCandidate": false,
+      "latencyMs": 43,
+      "error": null
+    },
+    {
+      "id": "storyseedling",
+      "name": "StorySeedling",
+      "site": "https://storyseedling.com/",
+      "ok": false,
+      "status": 403,
+      "finalUrl": "https://storyseedling.com/",
+      "redirected": false,
+      "hostChanged": false,
+      "movedTo": null,
+      "title": "Just a moment...",
+      "markers": [
+        "just a moment...",
+        "enable javascript and cookies to continue",
+        "cf_chl",
+        "cloudflare"
+      ],
+      "moveCandidate": false,
+      "latencyMs": 130,
+      "error": null
+    },
+    {
+      "id": "wuxiaworld",
+      "name": "Wuxia World",
+      "site": "https://www.wuxiaworld.com/",
+      "ok": true,
+      "status": 200,
+      "finalUrl": "https://www.wuxiaworld.com/",
+      "redirected": false,
+      "hostChanged": false,
+      "movedTo": null,
+      "title": "Wuxiaworld",
+      "markers": [],
+      "moveCandidate": false,
+      "latencyMs": 37,
+      "error": null
+    }
+  ]
+}

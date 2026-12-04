@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T03:58:29.1241657Z",
+  "generatedAt": "2026-12-04T15:03:18Z",
   "manifestUrl": "sources",
   "summary": {
     "total": 12,
-    "ready": 3,
-    "gated": 8,
+    "ready": 2,
+    "gated": 10,
     "empty": 0,
-    "degraded": 1,
+    "degraded": 0,
     "unreachable": 0,
     "broken": 0,
     "blocked": 0
@@ -21,20 +21,23 @@
       "plugin": {
         "id": "novelbin",
         "name": "Novel Bin",
-        "version": "3.0.2",
+        "version": "3.0.3",
         "site": "https://novelbin.xyz/"
       },
       "siteCheck": {
-        "ok": true,
-        "status": 200,
+        "ok": false,
+        "status": 403,
         "finalUrl": "https://novelbin.xyz/",
         "redirected": false,
-        "title": "Novelbin - Read Free Novels Online",
+        "title": "Just a moment...",
         "markers": [
+          "just a moment...",
+          "enable javascript and cookies to continue",
+          "cf_chl",
           "cloudflare"
         ],
         "error": null,
-        "latencyMs": 1197
+        "latencyMs": 176
       },
       "search": {
         "ok": true,
@@ -42,67 +45,67 @@
           {
             "query": "cultivation",
             "count": 50,
-            "latencyMs": 10006,
+            "latencyMs": 493,
             "error": null
           }
         ],
         "results": [
           {
-            "name": "My Cultivation Techniques Upgrade Automatically",
-            "path": "novel/my-cultivation-techniques-upgrade-automatically",
-            "cover": "https://boxnovela.b-cdn.net/thumbnail/my-cultivation-techniques-upgrade-automatically.jpg"
+            "name": "My Genesis Harem System in a Cultivation World",
+            "path": "novel/my-genesis-harem-system-in-a-cultivation-world",
+            "cover": "https://boxnovela.b-cdn.net/thumbnail/my-genesis-harem-system-in-a-cultivation-world.jpg"
           },
           {
-            "name": "MY WOMEN ARE MY CULTIVATION",
-            "path": "novel/my-women-are-my-cultivation",
-            "cover": "https://boxnovela.b-cdn.net/thumbnail/my-women-are-my-cultivation.jpg"
+            "name": "Dual Cultivation: Gathering SSS-Rank Wives in the Cultivation World",
+            "path": "novel/dual-cultivation-gathering-sss-rank-wives-in-the-cultivation-world",
+            "cover": "https://boxnovela.b-cdn.net/thumbnail/dual-cultivation-gathering-sss-rank-wives-in-the-cultivation-world.jpg"
           },
           {
-            "name": "Dual Cultivator Reborn [System In The Cultivation World]",
-            "path": "novel/dual-cultivator-reborn-system-in-the-cultivation-world",
-            "cover": "https://boxnovela.b-cdn.net/thumbnail/dual-cultivator-reborn-system-in-the-cultivation-world.jpg"
+            "name": "FAMILY CULTIVATION: SI CLAN'S PATH TO IMMORTALITY",
+            "path": "novel/family-cultivation-si-clans-path-to-immortality",
+            "cover": "https://boxnovela.b-cdn.net/thumbnail/family-cultivation-si-clans-path-to-immortality.jpg"
           },
           {
-            "name": "Family Cultivation: I Become a Mirror",
-            "path": "novel/family-cultivation-i-become-a-mirror",
-            "cover": "https://boxnovela.b-cdn.net/thumbnail/family-cultivation-i-become-a-mirror.jpg"
+            "name": "MILF DUAL CULTIVATION SYSTEM",
+            "path": "novel/milf-dual-cultivation-system",
+            "cover": "https://boxnovela.b-cdn.net/thumbnail/milf-dual-cultivation-system.jpg"
           },
           {
-            "name": "Eternal Life by Dual Cultivation",
-            "path": "novel/eternal-life-by-dual-cultivation",
-            "cover": "https://boxnovela.b-cdn.net/thumbnail/eternal-life-by-dual-cultivation.jpg"
+            "name": "A Regressor’s Tale of Cultivation",
+            "path": "novel/a-regressors-tale-of-cultivation",
+            "cover": "https://boxnovela.b-cdn.net/thumbnail/a-regressors-tale-of-cultivation.jpg"
           }
         ],
         "error": null
       },
       "novel": {
         "ok": true,
-        "name": "MY CULTIVATION TECHNIQUES UPGRADE AUTOMATICALLY",
-        "author": "First-Class Quitter",
+        "name": "My Genesis Harem System in a Cultivation World",
+        "author": "Nerois_Star",
         "status": "Ongoing",
-        "genres": "Eastern, System, Martial Arts",
-        "summaryLength": 662,
-        "chapterCount": 330,
+        "genres": "Eastern, Action, Adventure, Adult, Romance, System, Harem, Smut",
+        "summaryLength": 1463,
+        "chapterCount": 101,
         "chapters": [
           {
-            "name": "Chapter 1: Great Yun, Year 404, a Great Drought Across the Land...",
-            "path": "read/my-cultivation-techniques-upgrade-automatically/chapter-1"
+            "name": "Chapter 1 | Dragon Last Breath",
+            "path": "read/my-genesis-harem-system-in-a-cultivation-world/chapter-1"
           },
           {
-            "name": "Chapter 2: One Swift Grab to Protect",
-            "path": "read/my-cultivation-techniques-upgrade-automatically/chapter-2"
+            "name": "Chapter 2 | Hidden Path",
+            "path": "read/my-genesis-harem-system-in-a-cultivation-world/chapter-2"
           },
           {
-            "name": "Chapter 3: Can It Be Stronger Than My Cheat?",
-            "path": "read/my-cultivation-techniques-upgrade-automatically/chapter-3"
+            "name": "Chapter 3 | Ice Beauty First Crack",
+            "path": "read/my-genesis-harem-system-in-a-cultivation-world/chapter-3"
           },
           {
-            "name": "Chapter 4: Sorry, This Is My First Time",
-            "path": "read/my-cultivation-techniques-upgrade-automatically/chapter-4"
+            "name": "Chapter 4 | Servant Devotion",
+            "path": "read/my-genesis-harem-system-in-a-cultivation-world/chapter-4"
           },
           {
-            "name": "Chapter 5: Enjoy Acting?",
-            "path": "read/my-cultivation-techniques-upgrade-automatically/chapter-5"
+            "name": "Chapter 5 | A Week’s Grace",
+            "path": "read/my-genesis-harem-system-in-a-cultivation-world/chapter-5"
           }
         ],
         "word": null,
@@ -110,18 +113,20 @@
       },
       "chapter": {
         "ok": true,
-        "htmlLength": 10582,
-        "textLength": 9791,
-        "paragraphs": 113,
-        "sample": "Chapter 1: Chapter 1: Great Yun, Year 404, a Great Drought Across the Land... As Wu Chen regained consciousness, he quickly realized something was wrong. His body didn’t ache with the excruciating pain he expected after being run over by a truck. Instead, a wave of intense hunger washed over him, a ",
+        "htmlLength": 6424,
+        "textLength": 6011,
+        "paragraphs": 59,
+        "sample": "The first thing he tasted was blood. Xu Tianlong’s eyes snapped open, and copper flooded his mouth. The taste was thick, warm, wrong. His body convulsed before his mind caught up, chest locking, spine arching off a mattress that felt like straw and stone. ’What—’ The cough that followed tore through",
         "error": null
       },
       "taxonomy": {
-        "anchor": "wuxia",
+        "anchor": "action",
         "tags": [
+          "adult",
           "eastern",
-          "martial-arts",
-          "system"
+          "harem",
+          "system",
+          "unsorted"
         ],
         "space": "novel",
         "error": null
@@ -132,215 +137,42 @@
           "finalUrl": "https://boxnovela.b-cdn.net/lists/web_search.json",
           "status": 200,
           "redirected": false,
-          "length": 8107085,
+          "length": 8487697,
           "markers": []
         },
         {
-          "url": "https://boxnovela.b-cdn.net/novel/my-cultivation-techniques-upgrade-automatically.json",
-          "finalUrl": "https://boxnovela.b-cdn.net/novel/my-cultivation-techniques-upgrade-automatically.json",
+          "url": "https://boxnovela.b-cdn.net/novel/my-genesis-harem-system-in-a-cultivation-world.json",
+          "finalUrl": "https://boxnovela.b-cdn.net/novel/my-genesis-harem-system-in-a-cultivation-world.json",
           "status": 200,
           "redirected": false,
-          "length": 1036,
+          "length": 1944,
           "markers": []
         },
         {
-          "url": "https://boxnovela.b-cdn.net/chapters/8203825.json",
-          "finalUrl": "https://boxnovela.b-cdn.net/chapters/8203825.json",
+          "url": "https://boxnovela.b-cdn.net/chapters/9000710.json",
+          "finalUrl": "https://boxnovela.b-cdn.net/chapters/9000710.json",
           "status": 200,
           "redirected": false,
-          "length": 26208,
+          "length": 18702,
           "markers": []
         },
         {
-          "url": "https://boxnovela.b-cdn.net/read/8203825/0.json",
-          "finalUrl": "https://boxnovela.b-cdn.net/read/8203825/0.json",
+          "url": "https://boxnovela.b-cdn.net/read/9000710/0.json",
+          "finalUrl": "https://boxnovela.b-cdn.net/read/9000710/0.json",
           "status": 200,
           "redirected": false,
-          "length": 10818,
+          "length": 6556,
           "markers": []
         }
       ],
-      "latencyMs": 13030,
+      "latencyMs": 1520,
       "errors": [],
-      "checkedAt": "2026-11-30T18:44:55Z",
+      "checkedAt": "2026-12-04T15:02:50Z",
       "status": "ready",
-      "statusReason": "50 search results; 330 chapters; 9791 chars / 113 paragraphs",
+      "statusReason": "50 search results; 101 chapters; 6011 chars / 59 paragraphs",
       "notes": [
-        "taxonomy: wuxia / novel (3 tags)"
-      ]
-    },
-    {
-      "id": "storyseedling",
-      "name": "StorySeedling",
-      "site": "https://storyseedling.com/",
-      "bundleUrl": "",
-      "plugin": {
-        "id": "storyseedling",
-        "name": "StorySeedling",
-        "version": "1.0.6",
-        "site": "https://storyseedling.com/"
-      },
-      "siteCheck": {
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://storyseedling.com/",
-        "redirected": false,
-        "title": "Story Seedling &#8211; Explore the latest Novel now! Enjoy reading novels online! Join our discord server for the latest updates now!",
-        "markers": [
-          "cloudflare"
-        ],
-        "error": null,
-        "latencyMs": 3939
-      },
-      "search": {
-        "ok": true,
-        "queries": [
-          {
-            "query": "fantasy",
-            "count": 12,
-            "latencyMs": 7745,
-            "error": null
-          }
-        ],
-        "results": [
-          {
-            "name": "Reborn as an Imperial Consort: The Body-Swap Mystery of Saigetsu Palace",
-            "path": "series/286050/",
-            "cover": "https://i2.wp.com/storyseedling.com/public/images/2026/08/采月宮の入れ替わり妃.png?f=auto&q=10&w=400&h=400"
-          },
-          {
-            "name": "I'd Stake My Whole Life On Beating The Silver Witch",
-            "path": "series/276877/",
-            "cover": "https://i2.wp.com/storyseedling.com/public/images/2023/03/No-Image-Placeholder.svg_.png?f=auto&q=10&w=400&h=400"
-          },
-          {
-            "name": "The World’s Strongest Water Mage Mob Reincarnated into My Favorite Game, I Overturn Magic’s Common Sense and Rise to the Top with My New Family",
-            "path": "series/271163/",
-            "cover": "https://i2.wp.com/storyseedling.com/public/images/2026/01/The-Worlds-Strongest-Water-Mage-Mob-Reincarnated-into-My-Favorite-Game-I-Overturn-Magics-Common-Sense-and-Rise-to-the-Top-with-My-New-F.jpg?f=auto&q=10&w=400&h=400"
-          },
-          {
-            "name": "The Arcane Algorithm: A Game Developer's Guide to Reshaping a World With Magic",
-            "path": "series/265954/",
-            "cover": "https://i2.wp.com/storyseedling.com/public/images/2025/11/The-Arcane-Algorithm.jpg?f=auto&q=10&w=400&h=400"
-          },
-          {
-            "name": "The Immortal Grandpa Who Possessed a Magical Boy: An Unstoppable Sprint to Godhood.",
-            "path": "series/263790/",
-            "cover": "https://i2.wp.com/storyseedling.com/public/images/2025/11/The-Immortal-Grandpa-Who-Possessed-a-Magical-Boy-An-Unstoppable-Sprint-to-Godhood.jpg?f=auto&q=10&w=400&h=400"
-          }
-        ],
-        "error": null
-      },
-      "novel": {
-        "ok": true,
-        "name": "Reborn as an Imperial Consort: The Body-Swap Mystery of Saigetsu Palace",
-        "author": "Yel",
-        "status": "Ongoing",
-        "genres": "Comedy, Drama, Fantasy, Historical, Josei, Mystery, Romance, Shoujo Ai, Supernatural",
-        "summaryLength": 869,
-        "chapterCount": 43,
-        "chapters": [
-          {
-            "name": "Vol. 1 Chapter 1 - Prologue",
-            "path": "series/286050/v1/1"
-          },
-          {
-            "name": "Vol. 1 Chapter 2 - Reirou Palace",
-            "path": "series/286050/v1/2"
-          },
-          {
-            "name": "Vol. 1 Chapter 3 - The Assassination of Shishun",
-            "path": "series/286050/v1/3"
-          },
-          {
-            "name": "Vol. 1 Chapter 4 - At Saigetsu Palace (Part 1)",
-            "path": "series/286050/v1/4"
-          },
-          {
-            "name": "Vol. 1 Chapter 5 - At Saigetsu Palace (Part 2)",
-            "path": "series/286050/v1/5"
-          }
-        ],
-        "word": null,
-        "error": null
-      },
-      "chapter": {
-        "ok": true,
-        "htmlLength": 35518,
-        "textLength": 8306,
-        "paragraphs": 107,
-        "sample": "What on earth is going on…? When Shishun opened his eyes, a bed canopy unlike anything he had ever seen stretched above him, glittering and ornate. The morning air was crisp, but he felt none of the chill, wrapped to his neck in a blanket soft as silk. A faint, sweet fragrance drifted through the ro",
-        "error": null
-      },
-      "taxonomy": {
-        "anchor": "fantasy",
-        "tags": [
-          "josei",
-          "shoujo-ai",
-          "supernatural"
-        ],
-        "space": "novel",
-        "error": null
-      },
-      "network": [
-        {
-          "url": "https://storyseedling.com/browse",
-          "finalUrl": "https://storyseedling.com/browse/",
-          "status": 200,
-          "redirected": true,
-          "length": 299047,
-          "markers": []
-        },
-        {
-          "url": "https://storyseedling.com/ajax",
-          "finalUrl": "https://storyseedling.com/ajax",
-          "status": 200,
-          "redirected": false,
-          "length": 11398,
-          "markers": []
-        },
-        {
-          "url": "https://storyseedling.com/series/286050/",
-          "finalUrl": "https://storyseedling.com/series/286050/",
-          "status": 200,
-          "redirected": false,
-          "length": 133386,
-          "markers": []
-        },
-        {
-          "url": "https://storyseedling.com/ajax",
-          "finalUrl": "https://storyseedling.com/ajax",
-          "status": 200,
-          "redirected": false,
-          "length": 9036,
-          "markers": []
-        },
-        {
-          "url": "https://storyseedling.com/series/286050/v1/1",
-          "finalUrl": "https://storyseedling.com/series/286050/v1/1/",
-          "status": 200,
-          "redirected": true,
-          "length": 126541,
-          "markers": [
-            "captcha"
-          ]
-        },
-        {
-          "url": "https://storyseedling.com/series/286050/v1/1/content",
-          "finalUrl": "https://storyseedling.com/series/286050/v1/1/content",
-          "status": 200,
-          "redirected": false,
-          "length": 59598,
-          "markers": []
-        }
-      ],
-      "latencyMs": 16262,
-      "errors": [],
-      "checkedAt": "2026-11-30T18:45:10Z",
-      "status": "ready",
-      "statusReason": "12 search results; 43 chapters; 8306 chars / 107 paragraphs",
-      "notes": [
-        "taxonomy: fantasy / novel (3 tags)"
+        "site check failed; plugin result was used",
+        "taxonomy: action / novel (5 tags)"
       ]
     },
     {
@@ -362,7 +194,7 @@
         "title": "Wuxiaworld",
         "markers": [],
         "error": null,
-        "latencyMs": 2655
+        "latencyMs": 93
       },
       "search": {
         "ok": true,
@@ -370,13 +202,13 @@
           {
             "query": "cultivation",
             "count": 0,
-            "latencyMs": 430,
+            "latencyMs": 219,
             "error": null
           },
           {
             "query": "martial",
             "count": 5,
-            "latencyMs": 335,
+            "latencyMs": 207,
             "error": null
           }
         ],
@@ -414,7 +246,7 @@
         "name": "Martial World",
         "author": "Cocooned Cow (蚕茧里的牛)",
         "status": "Completed",
-        "genres": "Romance,Fantasy,Mystery,Xuanhuan,Action,Tragedy,Alchemy,Cooking",
+        "genres": "Mystery,Romance,Fantasy,Alchemy,Cooking,Xuanhuan,Action,Tragedy",
         "summaryLength": 291,
         "chapterCount": 2276,
         "chapters": [
@@ -503,9 +335,9 @@
           "markers": []
         }
       ],
-      "latencyMs": 7753,
+      "latencyMs": 1765,
       "errors": [],
-      "checkedAt": "2026-11-30T18:45:12Z",
+      "checkedAt": "2026-12-04T15:03:07Z",
       "status": "ready",
       "statusReason": "5 search results; 2276 chapters; 9516 chars / 43 paragraphs",
       "notes": [
@@ -513,143 +345,16 @@
       ]
     },
     {
-      "id": "novelarchive",
-      "name": "Novel Archive",
-      "site": "https://novelarchive.cc",
-      "bundleUrl": "",
-      "plugin": {
-        "id": "novelarchive",
-        "name": "Novel Archive",
-        "version": "1.0.1",
-        "site": "https://novelarchive.cc"
-      },
-      "siteCheck": {
-        "ok": true,
-        "status": 200,
-        "finalUrl": "https://novelarchive.st/",
-        "redirected": true,
-        "title": "Novel Archive | Home",
-        "markers": [
-          "cloudflare"
-        ],
-        "error": null,
-        "latencyMs": 2410
-      },
-      "search": {
-        "ok": true,
-        "queries": [
-          {
-            "query": "cultivation",
-            "count": 24,
-            "latencyMs": 5134,
-            "error": null
-          }
-        ],
-        "results": [
-          {
-            "name": "My Cultivation Life",
-            "path": "/novel?id=6ae02f0278fef87e66a80652",
-            "cover": "/api/novels/6ae02f0278fef87e66a80652/cover?w=640&q=72&format=webp"
-          },
-          {
-            "name": "Cultivation Mart",
-            "path": "/novel?id=6adef2449d5fbd59aa69c557",
-            "cover": "/api/novels/6adef2449d5fbd59aa69c557/cover?w=640&q=72&format=webp"
-          },
-          {
-            "name": "My Cultivation Life (Remake)",
-            "path": "/novel?id=6ad51abac6c0f654aa191437",
-            "cover": "/api/novels/6ad51abac6c0f654aa191437/cover?w=640&q=72&format=webp"
-          },
-          {
-            "name": "Mephistophelian Cultivation",
-            "path": "/novel?id=6ad4b634a2a8d8c8c16a76c8",
-            "cover": "/api/novels/6ad4b634a2a8d8c8c16a76c8/cover?w=640&q=72&format=webp"
-          },
-          {
-            "name": "Cultivation Game: Players vs NPCs",
-            "path": "/novel?id=6adf154c9d5fbd59aa6b4f5d",
-            "cover": "/api/novels/6adf154c9d5fbd59aa6b4f5d/cover?w=640&q=72&format=webp"
-          }
-        ],
-        "error": null
-      },
-      "novel": {
-        "ok": true,
-        "name": "My Cultivation Life",
-        "author": "CULTIVATION DUDE",
-        "status": "On Hiatus",
-        "genres": "Reincarnation,Martial Arts,Multiple Lovers,Action,Adventure,Fantasy,Historical",
-        "summaryLength": 119,
-        "chapterCount": 1,
-        "chapters": [
-          {
-            "name": "My Cultivation Life",
-            "path": "/reader?novel=6ae02f0278fef87e66a80652&chapter=1"
-          }
-        ],
-        "word": null,
-        "error": null
-      },
-      "chapter": {
-        "ok": true,
-        "htmlLength": 1369,
-        "textLength": 1362,
-        "paragraphs": 1,
-        "sample": "My name is Ye Feng I had reincarnated into a cultivation world. I had been in this world for 10 years already. In my previous life i had finally graduated university after all my hard work just so that I can get a good job. I had just finish my graduation ceremony. After the ceremony I was on my way",
-        "error": null
-      },
-      "taxonomy": {
-        "anchor": "wuxia",
-        "tags": [
-          "martial-arts",
-          "reincarnation",
-          "unsorted"
-        ],
-        "space": "novel",
-        "error": null
-      },
-      "network": [
-        {
-          "url": "https://novelarchive.cc/api/novels?page=1&per_page=24&search=cultivation",
-          "finalUrl": "https://novelarchive.st/api/novels?page=1&per_page=24&search=cultivation",
-          "status": 200,
-          "redirected": true,
-          "length": 40684,
-          "markers": []
-        },
-        {
-          "url": "https://novelarchive.cc/api/novels/6ae02f0278fef87e66a80652",
-          "finalUrl": "https://novelarchive.st/api/novels/6ae02f0278fef87e66a80652",
-          "status": 200,
-          "redirected": true,
-          "length": 969,
-          "markers": []
-        },
-        {
-          "url": "https://novelarchive.cc/api/novels/6ae02f0278fef87e66a80652/chapters/1",
-          "finalUrl": "https://novelarchive.st/api/novels/6ae02f0278fef87e66a80652/chapters/1",
-          "status": 200,
-          "redirected": true,
-          "length": 1747,
-          "markers": []
-        }
-      ],
-      "latencyMs": 11624,
-      "errors": [],
-      "checkedAt": "2026-11-30T18:44:55Z",
-      "status": "degraded",
-      "statusReason": "chapter text is thin (1362 chars / 1 paragraphs; need 500 / 3)",
-      "notes": [
-        "chapter below readability threshold (1362 chars, 1 paragraphs)",
-        "taxonomy: wuxia / novel (3 tags)"
-      ]
-    },
-    {
       "id": "allnovel",
       "name": "AllNovel",
-      "status": "gated",
-      "statusReason": "site returned a challenge, rate-limit or access-denied page",
+      "site": "https://novelfull.com/",
+      "bundleUrl": "",
+      "plugin": {
+        "id": "allnovel",
+        "name": "AllNovel",
+        "version": "2.3.6",
+        "site": "https://novelfull.com/"
+      },
       "siteCheck": {
         "ok": false,
         "status": 403,
@@ -663,7 +368,7 @@
           "cloudflare"
         ],
         "error": null,
-        "latencyMs": 158
+        "latencyMs": 123
       },
       "search": {
         "ok": false,
@@ -671,19 +376,19 @@
           {
             "query": "cultivation",
             "count": 0,
-            "latencyMs": 48,
+            "latencyMs": 140,
             "error": "Could not reach site ('403') try to open in webview."
           },
           {
             "query": "romance",
             "count": 0,
-            "latencyMs": 3060,
+            "latencyMs": 3100,
             "error": "Could not reach site ('403') try to open in webview."
           },
           {
             "query": "system",
             "count": 0,
-            "latencyMs": 3038,
+            "latencyMs": 3037,
             "error": "Could not reach site ('403') try to open in webview."
           }
         ],
@@ -710,24 +415,58 @@
         "sample": null,
         "error": null
       },
+      "taxonomy": null,
+      "network": [
+        {
+          "url": "https://novelfull.com/search?keyword=cultivation&page=1",
+          "finalUrl": "https://novelfull.com/search?keyword=cultivation&page=1",
+          "status": 403,
+          "redirected": false,
+          "length": 5821,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        },
+        {
+          "url": "https://novelfull.com/search?keyword=romance&page=1",
+          "finalUrl": "https://novelfull.com/search?keyword=romance&page=1",
+          "status": 403,
+          "redirected": false,
+          "length": 5809,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        },
+        {
+          "url": "https://novelfull.com/search?keyword=system&page=1",
+          "finalUrl": "https://novelfull.com/search?keyword=system&page=1",
+          "status": 403,
+          "redirected": false,
+          "length": 5806,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        }
+      ],
+      "latencyMs": 7709,
       "errors": [],
+      "checkedAt": "2026-12-04T15:02:36Z",
+      "status": "gated",
+      "statusReason": "site returned a challenge, rate-limit or access-denied page",
       "notes": [
         "search did not complete",
         "novel metadata unavailable",
         "site check failed; plugin result was used"
-      ],
-      "site": "https://novelfull.com/",
-      "bundleUrl": "",
-      "plugin": {
-        "id": "allnovel",
-        "name": "AllNovel",
-        "version": "2.3.6",
-        "site": "https://novelfull.com/"
-      },
-      "taxonomy": null,
-      "network": [],
-      "latencyMs": 6304,
-      "checkedAt": "2026-12-01T03:56:50.2354709Z"
+      ]
     },
     {
       "id": "archiveofourown",
@@ -748,7 +487,7 @@
         "title": "Home | Archive of Our Own",
         "markers": [],
         "error": null,
-        "latencyMs": 4835
+        "latencyMs": 134
       },
       "search": {
         "ok": false,
@@ -756,20 +495,20 @@
           {
             "query": "harry potter",
             "count": 0,
-            "latencyMs": 40017,
+            "latencyMs": 40001,
             "error": "timeout: search harry potter"
           },
           {
             "query": "dragon",
             "count": 0,
-            "latencyMs": 628,
+            "latencyMs": 158,
             "error": "429 | AO3 request timed out / blocked: HTTP 429"
           },
           {
             "query": "coffee shop",
             "count": 0,
-            "latencyMs": 40016,
-            "error": "timeout: search coffee shop"
+            "latencyMs": 149,
+            "error": "429 | AO3 request timed out / blocked: HTTP 429"
           }
         ],
         "results": [],
@@ -806,17 +545,17 @@
           "markers": []
         },
         {
-          "url": "https://archiveofourown.org/works/search?commit=Search&page=1&work_search%5Blanguage_id%5D=en&work_search%5Bquery%5D=harry+potter",
-          "finalUrl": "https://archiveofourown.org/works/search?commit=Search&page=1&work_search%5Blanguage_id%5D=en&work_search%5Bquery%5D=harry+potter",
-          "status": 503,
+          "url": "https://archiveofourown.org/works/search?commit=Search&page=1&work_search%5Blanguage_id%5D=en&work_search%5Bquery%5D=coffee+shop",
+          "finalUrl": "https://archiveofourown.org/works/search?commit=Search&page=1&work_search%5Blanguage_id%5D=en&work_search%5Bquery%5D=coffee+shop",
+          "status": 429,
           "redirected": false,
-          "length": 10704,
+          "length": 221,
           "markers": []
         }
       ],
-      "latencyMs": 89275,
+      "latencyMs": 41749,
       "errors": [],
-      "checkedAt": "2026-11-30T18:44:46Z",
+      "checkedAt": "2026-12-04T15:02:36Z",
       "status": "gated",
       "statusReason": "site returned a challenge, rate-limit or access-denied page",
       "notes": [
@@ -848,7 +587,7 @@
           "cloudflare"
         ],
         "error": null,
-        "latencyMs": 4354
+        "latencyMs": 97
       },
       "search": {
         "ok": false,
@@ -856,19 +595,19 @@
           {
             "query": "exo",
             "count": 0,
-            "latencyMs": 281,
+            "latencyMs": 50,
             "error": "403 | Could not reach https://www.asianfanfics.com/htmx/browse/search?q=exo&page=1 (403)"
           },
           {
             "query": "bts",
             "count": 0,
-            "latencyMs": 236,
+            "latencyMs": 141,
             "error": "403 | Could not reach https://www.asianfanfics.com/htmx/browse/search?q=bts&page=1 (403)"
           },
           {
             "query": "fantasy",
             "count": 0,
-            "latencyMs": 275,
+            "latencyMs": 40,
             "error": "403 | Could not reach https://www.asianfanfics.com/htmx/browse/search?q=fantasy&page=1 (403)"
           }
         ],
@@ -902,7 +641,7 @@
           "finalUrl": "https://www.asianfanfics.com/htmx/browse/search?q=exo&page=1",
           "status": 403,
           "redirected": false,
-          "length": 5864,
+          "length": 5907,
           "markers": [
             "just a moment...",
             "enable javascript and cookies to continue",
@@ -915,7 +654,7 @@
           "finalUrl": "https://www.asianfanfics.com/htmx/browse/search?q=bts&page=1",
           "status": 403,
           "redirected": false,
-          "length": 5864,
+          "length": 5907,
           "markers": [
             "just a moment...",
             "enable javascript and cookies to continue",
@@ -928,7 +667,7 @@
           "finalUrl": "https://www.asianfanfics.com/htmx/browse/search?q=fantasy&page=1",
           "status": 403,
           "redirected": false,
-          "length": 5919,
+          "length": 5940,
           "markers": [
             "just a moment...",
             "enable javascript and cookies to continue",
@@ -937,9 +676,9 @@
           ]
         }
       ],
-      "latencyMs": 9141,
+      "latencyMs": 1633,
       "errors": [],
-      "checkedAt": "2026-11-30T18:44:46Z",
+      "checkedAt": "2026-12-04T15:02:44Z",
       "status": "gated",
       "statusReason": "site returned a challenge, rate-limit or access-denied page",
       "notes": [
@@ -972,7 +711,7 @@
           "cloudflare"
         ],
         "error": null,
-        "latencyMs": 4800
+        "latencyMs": 532
       },
       "search": {
         "ok": true,
@@ -980,7 +719,7 @@
           {
             "query": "werewolf",
             "count": 10,
-            "latencyMs": 509,
+            "latencyMs": 1308,
             "error": null
           }
         ],
@@ -1057,7 +796,7 @@
           "finalUrl": "https://www.inkitt.com/stories/action/313774",
           "status": 403,
           "redirected": false,
-          "length": 5712,
+          "length": 5734,
           "markers": [
             "just a moment...",
             "enable javascript and cookies to continue",
@@ -1078,7 +817,7 @@
           "finalUrl": "https://www.inkitt.com/stories/action/313774/chapters/1",
           "status": 403,
           "redirected": false,
-          "length": 5767,
+          "length": 5432,
           "markers": [
             "just a moment...",
             "enable javascript and cookies to continue",
@@ -1091,7 +830,7 @@
           "finalUrl": "https://www.inkitt.com/stories/action/313774/chapters/2",
           "status": 403,
           "redirected": false,
-          "length": 5767,
+          "length": 5432,
           "markers": [
             "just a moment...",
             "enable javascript and cookies to continue",
@@ -1100,9 +839,9 @@
           ]
         }
       ],
-      "latencyMs": 8957,
+      "latencyMs": 2532,
       "errors": [],
-      "checkedAt": "2026-11-30T18:44:46Z",
+      "checkedAt": "2026-12-04T15:02:46Z",
       "status": "gated",
       "statusReason": "site returned a challenge, rate-limit or access-denied page",
       "notes": [
@@ -1110,10 +849,139 @@
       ]
     },
     {
-      "id": "novelfire",
-      "name": "Novel Fire",
+      "id": "novelarchive",
+      "name": "Novel Archive",
+      "site": "https://novelarchive.cc",
+      "bundleUrl": "",
+      "plugin": {
+        "id": "novelarchive",
+        "name": "Novel Archive",
+        "version": "1.0.1",
+        "site": "https://novelarchive.cc"
+      },
+      "siteCheck": {
+        "ok": false,
+        "status": 403,
+        "finalUrl": "https://novelarchive.st/",
+        "redirected": true,
+        "title": "Just a moment...",
+        "markers": [
+          "just a moment...",
+          "enable javascript and cookies to continue",
+          "cf_chl",
+          "cloudflare"
+        ],
+        "error": null,
+        "latencyMs": 388
+      },
+      "search": {
+        "ok": true,
+        "queries": [
+          {
+            "query": "cultivation",
+            "count": 0,
+            "latencyMs": 175,
+            "error": null
+          },
+          {
+            "query": "magic",
+            "count": 0,
+            "latencyMs": 188,
+            "error": null
+          },
+          {
+            "query": "system",
+            "count": 0,
+            "latencyMs": 150,
+            "error": null
+          }
+        ],
+        "results": [],
+        "error": null
+      },
+      "novel": {
+        "ok": false,
+        "name": null,
+        "author": null,
+        "status": null,
+        "genres": null,
+        "summaryLength": 0,
+        "chapterCount": 0,
+        "chapters": [],
+        "word": null,
+        "error": null
+      },
+      "chapter": {
+        "ok": false,
+        "htmlLength": 0,
+        "textLength": 0,
+        "paragraphs": 0,
+        "sample": null,
+        "error": null
+      },
+      "taxonomy": null,
+      "network": [
+        {
+          "url": "https://novelarchive.cc/api/novels?page=1&per_page=24&search=cultivation",
+          "finalUrl": "https://novelarchive.st/api/novels?page=1&per_page=24&search=cultivation",
+          "status": 403,
+          "redirected": true,
+          "length": 5819,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        },
+        {
+          "url": "https://novelarchive.cc/api/novels?page=1&per_page=24&search=magic",
+          "finalUrl": "https://novelarchive.st/api/novels?page=1&per_page=24&search=magic",
+          "status": 403,
+          "redirected": true,
+          "length": 5800,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        },
+        {
+          "url": "https://novelarchive.cc/api/novels?page=1&per_page=24&search=system",
+          "finalUrl": "https://novelarchive.st/api/novels?page=1&per_page=24&search=system",
+          "status": 403,
+          "redirected": true,
+          "length": 5782,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        }
+      ],
+      "latencyMs": 2197,
+      "errors": [],
+      "checkedAt": "2026-12-04T15:02:48Z",
       "status": "gated",
       "statusReason": "site returned a challenge, rate-limit or access-denied page",
+      "notes": [
+        "novel metadata unavailable",
+        "site check failed; plugin result was used"
+      ]
+    },
+    {
+      "id": "novelfire",
+      "name": "Novel Fire",
+      "site": "https://novelfire.net/",
+      "bundleUrl": "",
+      "plugin": {
+        "id": "novelfire",
+        "name": "Novel Fire",
+        "version": "1.4.8",
+        "site": "https://novelfire.net/"
+      },
       "siteCheck": {
         "ok": false,
         "status": 403,
@@ -1127,7 +995,7 @@
           "cloudflare"
         ],
         "error": null,
-        "latencyMs": 115
+        "latencyMs": 189
       },
       "search": {
         "ok": false,
@@ -1135,19 +1003,19 @@
           {
             "query": "cultivation",
             "count": 0,
-            "latencyMs": 48,
+            "latencyMs": 82,
             "error": "Cloudflare is blocking requests. Try again later. | 403 | Cloudflare is blocking requests. Try again later."
           },
           {
             "query": "romance",
             "count": 0,
-            "latencyMs": 48,
+            "latencyMs": 120,
             "error": "Cloudflare is blocking requests. Try again later. | 403 | Cloudflare is blocking requests. Try again later."
           },
           {
             "query": "system",
             "count": 0,
-            "latencyMs": 38,
+            "latencyMs": 141,
             "error": "Cloudflare is blocking requests. Try again later. | 403 | Cloudflare is blocking requests. Try again later."
           }
         ],
@@ -1174,30 +1042,70 @@
         "sample": null,
         "error": null
       },
+      "taxonomy": null,
+      "network": [
+        {
+          "url": "https://novelfire.net/search?keyword=cultivation&page=1",
+          "finalUrl": "https://novelfire.net/search?keyword=cultivation&page=1",
+          "status": 403,
+          "redirected": false,
+          "length": 5735,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        },
+        {
+          "url": "https://novelfire.net/search?keyword=romance&page=1",
+          "finalUrl": "https://novelfire.net/search?keyword=romance&page=1",
+          "status": 403,
+          "redirected": false,
+          "length": 5384,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        },
+        {
+          "url": "https://novelfire.net/search?keyword=system&page=1",
+          "finalUrl": "https://novelfire.net/search?keyword=system&page=1",
+          "status": 403,
+          "redirected": false,
+          "length": 5699,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        }
+      ],
+      "latencyMs": 1829,
       "errors": [],
+      "checkedAt": "2026-12-04T15:02:52Z",
+      "status": "gated",
+      "statusReason": "site returned a challenge, rate-limit or access-denied page",
       "notes": [
         "search did not complete",
         "novel metadata unavailable",
         "site check failed; plugin result was used"
-      ],
-      "site": "https://novelfire.net/",
-      "bundleUrl": "",
-      "plugin": {
-        "id": "novelfire",
-        "name": "Novel Fire",
-        "version": "1.4.8",
-        "site": "https://novelfire.net/"
-      },
-      "taxonomy": null,
-      "network": [],
-      "latencyMs": 249,
-      "checkedAt": "2026-12-01T03:56:57.0816297Z"
+      ]
     },
     {
       "id": "novelping",
       "name": "Novel Ping",
-      "status": "gated",
-      "statusReason": "site returned a challenge, rate-limit or access-denied page",
+      "site": "https://novelping.com/",
+      "bundleUrl": "",
+      "plugin": {
+        "id": "novelping",
+        "name": "Novel Ping",
+        "version": "2.3.4",
+        "site": "https://novelping.com/"
+      },
       "siteCheck": {
         "ok": false,
         "status": 403,
@@ -1211,7 +1119,7 @@
           "cloudflare"
         ],
         "error": null,
-        "latencyMs": 117
+        "latencyMs": 187
       },
       "search": {
         "ok": false,
@@ -1219,19 +1127,19 @@
           {
             "query": "cultivation",
             "count": 0,
-            "latencyMs": 38,
+            "latencyMs": 115,
             "error": "Could not reach site ('403') try to open in webview."
           },
           {
             "query": "romance",
             "count": 0,
-            "latencyMs": 3036,
+            "latencyMs": 3091,
             "error": "Could not reach site ('403') try to open in webview."
           },
           {
             "query": "system",
             "count": 0,
-            "latencyMs": 3046,
+            "latencyMs": 3067,
             "error": "Could not reach site ('403') try to open in webview."
           }
         ],
@@ -1258,24 +1166,58 @@
         "sample": null,
         "error": null
       },
+      "taxonomy": null,
+      "network": [
+        {
+          "url": "https://novelping.com/search?keyword=cultivation&page=1",
+          "finalUrl": "https://novelping.com/search?keyword=cultivation&page=1",
+          "status": 403,
+          "redirected": false,
+          "length": 5735,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        },
+        {
+          "url": "https://novelping.com/search?keyword=romance&page=1",
+          "finalUrl": "https://novelping.com/search?keyword=romance&page=1",
+          "status": 403,
+          "redirected": false,
+          "length": 5702,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        },
+        {
+          "url": "https://novelping.com/search?keyword=system&page=1",
+          "finalUrl": "https://novelping.com/search?keyword=system&page=1",
+          "status": 403,
+          "redirected": false,
+          "length": 5699,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        }
+      ],
+      "latencyMs": 7756,
       "errors": [],
+      "checkedAt": "2026-12-04T15:02:54Z",
+      "status": "gated",
+      "statusReason": "site returned a challenge, rate-limit or access-denied page",
       "notes": [
         "search did not complete",
         "novel metadata unavailable",
         "site check failed; plugin result was used"
-      ],
-      "site": "https://novelping.com/",
-      "bundleUrl": "",
-      "plugin": {
-        "id": "novelping",
-        "name": "Novel Ping",
-        "version": "2.3.4",
-        "site": "https://novelping.com/"
-      },
-      "taxonomy": null,
-      "network": [],
-      "latencyMs": 6237,
-      "checkedAt": "2026-12-01T03:57:04.6298471Z"
+      ]
     },
     {
       "id": "royalroad",
@@ -1301,7 +1243,7 @@
           "cloudflare"
         ],
         "error": null,
-        "latencyMs": 895
+        "latencyMs": 51
       },
       "search": {
         "ok": false,
@@ -1309,19 +1251,19 @@
           {
             "query": "dungeon",
             "count": 0,
-            "latencyMs": 201,
+            "latencyMs": 33,
             "error": "Royal Road's bot check could not be passed. Open a novel from Royal Road in WebView, wait for it to load, then try again."
           },
           {
             "query": "cultivation",
             "count": 0,
-            "latencyMs": 205,
+            "latencyMs": 24,
             "error": "Royal Road's bot check could not be passed. Open a novel from Royal Road in WebView, wait for it to load, then try again."
           },
           {
             "query": "magic",
             "count": 0,
-            "latencyMs": 241,
+            "latencyMs": 16,
             "error": "Royal Road's bot check could not be passed. Open a novel from Royal Road in WebView, wait for it to load, then try again."
           }
         ],
@@ -1355,7 +1297,7 @@
           "finalUrl": "https://www.royalroad.com/fictions/search?page=1&title=dungeon&globalFilters=true",
           "status": 403,
           "redirected": false,
-          "length": 5926,
+          "length": 5969,
           "markers": [
             "just a moment...",
             "enable javascript and cookies to continue",
@@ -1368,7 +1310,7 @@
           "finalUrl": "https://www.royalroad.com/fictions/search?page=1&title=cultivation&globalFilters=true",
           "status": 403,
           "redirected": false,
-          "length": 5938,
+          "length": 5981,
           "markers": [
             "just a moment...",
             "enable javascript and cookies to continue",
@@ -1381,7 +1323,7 @@
           "finalUrl": "https://www.royalroad.com/fictions/search?page=1&title=magic&globalFilters=true",
           "status": 403,
           "redirected": false,
-          "length": 5920,
+          "length": 5963,
           "markers": [
             "just a moment...",
             "enable javascript and cookies to continue",
@@ -1390,9 +1332,9 @@
           ]
         }
       ],
-      "latencyMs": 3660,
+      "latencyMs": 1427,
       "errors": [],
-      "checkedAt": "2026-11-30T18:45:07Z",
+      "checkedAt": "2026-12-04T15:03:01Z",
       "status": "gated",
       "statusReason": "site returned a challenge, rate-limit or access-denied page",
       "notes": [
@@ -1425,7 +1367,7 @@
           "cloudflare"
         ],
         "error": null,
-        "latencyMs": 907
+        "latencyMs": 111
       },
       "search": {
         "ok": true,
@@ -1433,19 +1375,19 @@
           {
             "query": "reincarnation",
             "count": 0,
-            "latencyMs": 234,
+            "latencyMs": 166,
             "error": null
           },
           {
             "query": "system",
             "count": 0,
-            "latencyMs": 226,
+            "latencyMs": 43,
             "error": null
           },
           {
             "query": "villainess",
             "count": 0,
-            "latencyMs": 426,
+            "latencyMs": 46,
             "error": null
           }
         ],
@@ -1479,7 +1421,7 @@
           "finalUrl": "https://www.scribblehub.com/series-finder/?sf=1&sh=reincarnation&pg=1",
           "status": 403,
           "redirected": false,
-          "length": 5848,
+          "length": 5891,
           "markers": [
             "just a moment...",
             "enable javascript and cookies to continue",
@@ -1492,7 +1434,7 @@
           "finalUrl": "https://www.scribblehub.com/series-finder/?sf=1&sh=system&pg=1",
           "status": 403,
           "redirected": false,
-          "length": 5827,
+          "length": 5870,
           "markers": [
             "just a moment...",
             "enable javascript and cookies to continue",
@@ -1505,7 +1447,7 @@
           "finalUrl": "https://www.scribblehub.com/series-finder/?sf=1&sh=villainess&pg=1",
           "status": 403,
           "redirected": false,
-          "length": 5839,
+          "length": 5882,
           "markers": [
             "just a moment...",
             "enable javascript and cookies to continue",
@@ -1514,12 +1456,175 @@
           ]
         }
       ],
-      "latencyMs": 3585,
+      "latencyMs": 1662,
       "errors": [],
-      "checkedAt": "2026-11-30T18:45:08Z",
+      "checkedAt": "2026-12-04T15:03:03Z",
       "status": "gated",
       "statusReason": "site returned a challenge, rate-limit or access-denied page",
       "notes": [
+        "novel metadata unavailable",
+        "site check failed; plugin result was used"
+      ]
+    },
+    {
+      "id": "storyseedling",
+      "name": "StorySeedling",
+      "site": "https://storyseedling.com/",
+      "bundleUrl": "",
+      "plugin": {
+        "id": "storyseedling",
+        "name": "StorySeedling",
+        "version": "1.0.6",
+        "site": "https://storyseedling.com/"
+      },
+      "siteCheck": {
+        "ok": false,
+        "status": 403,
+        "finalUrl": "https://storyseedling.com/",
+        "redirected": false,
+        "title": "Just a moment...",
+        "markers": [
+          "just a moment...",
+          "enable javascript and cookies to continue",
+          "cf_chl",
+          "cloudflare"
+        ],
+        "error": null,
+        "latencyMs": 133
+      },
+      "search": {
+        "ok": false,
+        "queries": [
+          {
+            "query": "fantasy",
+            "count": 0,
+            "latencyMs": 367,
+            "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+          },
+          {
+            "query": "romance",
+            "count": 0,
+            "latencyMs": 544,
+            "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+          },
+          {
+            "query": "system",
+            "count": 0,
+            "latencyMs": 237,
+            "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+          }
+        ],
+        "results": [],
+        "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+      },
+      "novel": {
+        "ok": false,
+        "name": null,
+        "author": null,
+        "status": null,
+        "genres": null,
+        "summaryLength": 0,
+        "chapterCount": 0,
+        "chapters": [],
+        "word": null,
+        "error": null
+      },
+      "chapter": {
+        "ok": false,
+        "htmlLength": 0,
+        "textLength": 0,
+        "paragraphs": 0,
+        "sample": null,
+        "error": null
+      },
+      "taxonomy": null,
+      "network": [
+        {
+          "url": "https://storyseedling.com/browse",
+          "finalUrl": "https://storyseedling.com/browse",
+          "status": 403,
+          "redirected": false,
+          "length": 5607,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        },
+        {
+          "url": "https://storyseedling.com/ajax",
+          "finalUrl": "https://storyseedling.com/ajax",
+          "status": 403,
+          "redirected": false,
+          "length": 5836,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        },
+        {
+          "url": "https://storyseedling.com/browse",
+          "finalUrl": "https://storyseedling.com/browse",
+          "status": 403,
+          "redirected": false,
+          "length": 5607,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        },
+        {
+          "url": "https://storyseedling.com/ajax",
+          "finalUrl": "https://storyseedling.com/ajax",
+          "status": 403,
+          "redirected": false,
+          "length": 5836,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        },
+        {
+          "url": "https://storyseedling.com/browse",
+          "finalUrl": "https://storyseedling.com/browse",
+          "status": 403,
+          "redirected": false,
+          "length": 5607,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        },
+        {
+          "url": "https://storyseedling.com/ajax",
+          "finalUrl": "https://storyseedling.com/ajax",
+          "status": 403,
+          "redirected": false,
+          "length": 5836,
+          "markers": [
+            "just a moment...",
+            "enable javascript and cookies to continue",
+            "cf_chl",
+            "cloudflare"
+          ]
+        }
+      ],
+      "latencyMs": 2580,
+      "errors": [],
+      "checkedAt": "2026-12-04T15:03:05Z",
+      "status": "gated",
+      "statusReason": "site returned a challenge, rate-limit or access-denied page",
+      "notes": [
+        "search did not complete",
         "novel metadata unavailable",
         "site check failed; plugin result was used"
       ]
