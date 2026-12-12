@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-04T15:03:18Z",
+  "checkedAt": "2026-12-12T19:18:42Z",
   "sources": [
     {
       "id": "allnovel",
@@ -20,7 +20,7 @@
         "cloudflare"
       ],
       "moveCandidate": false,
-      "latencyMs": 43,
+      "latencyMs": 55,
       "error": null
     },
     {
@@ -36,7 +36,7 @@
       "title": "Home | Archive of Our Own",
       "markers": [],
       "moveCandidate": false,
-      "latencyMs": 60,
+      "latencyMs": 42,
       "error": null
     },
     {
@@ -57,7 +57,7 @@
         "cloudflare"
       ],
       "moveCandidate": false,
-      "latencyMs": 137,
+      "latencyMs": 32,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
         "cloudflare"
       ],
       "moveCandidate": false,
-      "latencyMs": 41,
+      "latencyMs": 32,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
         "cloudflare"
       ],
       "moveCandidate": false,
-      "latencyMs": 156,
+      "latencyMs": 86,
       "error": null
     },
     {
@@ -120,7 +120,7 @@
         "cloudflare"
       ],
       "moveCandidate": false,
-      "latencyMs": 141,
+      "latencyMs": 53,
       "error": null
     },
     {
@@ -141,7 +141,7 @@
         "cloudflare"
       ],
       "moveCandidate": false,
-      "latencyMs": 65,
+      "latencyMs": 38,
       "error": null
     },
     {
@@ -162,7 +162,7 @@
         "cloudflare"
       ],
       "moveCandidate": false,
-      "latencyMs": 109,
+      "latencyMs": 38,
       "error": null
     },
     {
@@ -183,7 +183,7 @@
         "cloudflare"
       ],
       "moveCandidate": false,
-      "latencyMs": 24,
+      "latencyMs": 35,
       "error": null
     },
     {
@@ -196,15 +196,14 @@
       "redirected": false,
       "hostChanged": false,
       "movedTo": null,
-      "title": "Just a moment...",
+      "title": "Attention Required! | Cloudflare",
       "markers": [
-        "just a moment...",
-        "enable javascript and cookies to continue",
-        "cf_chl",
+        "attention required! | cloudflare",
+        "captcha",
         "cloudflare"
       ],
       "moveCandidate": false,
-      "latencyMs": 43,
+      "latencyMs": 32,
       "error": null
     },
     {
@@ -225,7 +224,7 @@
         "cloudflare"
       ],
       "moveCandidate": false,
-      "latencyMs": 130,
+      "latencyMs": 41,
       "error": null
     },
     {
@@ -241,7 +240,7 @@
       "title": "Wuxiaworld",
       "markers": [],
       "moveCandidate": false,
-      "latencyMs": 37,
+      "latencyMs": 52,
       "error": null
     }
   ]
