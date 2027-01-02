@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "packVersion": "0.2.1",
-  "generatedAt": "2027-01-01T12:11:40Z",
+  "generatedAt": "2027-01-02T11:07:30Z",
   "taxonomyVersion": "1",
   "baseUrl": "https://raw.githubusercontent.com/comicsplug-cmd/word-plugins/main/dist",
   "taxonomy": {
@@ -29,7 +29,7 @@
       "rateLimitMs": 1200,
       "status": "gated",
       "statusReason": "site returned a challenge, rate-limit or access-denied page",
-      "lastChecked": "2027-01-01T12:09:39Z",
+      "lastChecked": "2027-01-02T11:05:07Z",
       "needsVerification": true,
       "verificationHint": "The GitHub Actions probe received HTTP 403 with a Cloudflare challenge. Open AllNovel in the in-app WebView to complete verification, then retry.",
       "challengeMarkers": [
@@ -65,9 +65,9 @@
       "requiresCookies": true,
       "wordMetadata": false,
       "rateLimitMs": 1500,
-      "status": "broken",
-      "statusReason": "search worked but novel parsing failed",
-      "lastChecked": "2027-01-01T12:09:39Z",
+      "status": "gated",
+      "statusReason": "site returned a challenge, rate-limit or access-denied page",
+      "lastChecked": "2027-01-02T11:05:07Z",
       "needsVerification": true,
       "verificationHint": "Archive of Our Own may ask for an adult-content acknowledgement or a Cloudflare check. Open the source in the in-app WebView to set cookies.",
       "challengeMarkers": [
@@ -105,7 +105,7 @@
       "rateLimitMs": 1200,
       "status": "gated",
       "statusReason": "site returned a challenge, rate-limit or access-denied page",
-      "lastChecked": "2027-01-01T12:09:46Z",
+      "lastChecked": "2027-01-02T11:05:15Z",
       "needsVerification": true,
       "verificationHint": "Asianfanfics may require a Cloudflare check or login. Open the source in the in-app WebView.",
       "challengeMarkers": [
@@ -143,7 +143,7 @@
       "rateLimitMs": 1200,
       "status": "gated",
       "statusReason": "site returned a challenge, rate-limit or access-denied page",
-      "lastChecked": "2027-01-01T12:09:48Z",
+      "lastChecked": "2027-01-02T11:05:17Z",
       "needsVerification": true,
       "verificationHint": "Inkitt may require a Cloudflare check or login. Open the source in the in-app WebView.",
       "challengeMarkers": [
@@ -181,7 +181,7 @@
       "rateLimitMs": 750,
       "status": "gated",
       "statusReason": "site returned a challenge, rate-limit or access-denied page",
-      "lastChecked": "2027-01-01T12:09:48Z",
+      "lastChecked": "2027-01-02T11:05:17Z",
       "needsVerification": true,
       "verificationHint": "",
       "challengeMarkers": [
@@ -218,8 +218,8 @@
       "wordMetadata": false,
       "rateLimitMs": 750,
       "status": "ready",
-      "statusReason": "50 search results; 903 chapters; 9608 chars / 95 paragraphs",
-      "lastChecked": "2027-01-01T12:09:50Z",
+      "statusReason": "50 search results; 964 chapters; 9389 chars / 182 paragraphs",
+      "lastChecked": "2027-01-02T11:05:19Z",
       "needsVerification": false,
       "verificationHint": "",
       "challengeMarkers": [
@@ -257,7 +257,7 @@
       "rateLimitMs": 1200,
       "status": "gated",
       "statusReason": "site returned a challenge, rate-limit or access-denied page",
-      "lastChecked": "2027-01-01T12:09:54Z",
+      "lastChecked": "2027-01-02T11:05:21Z",
       "needsVerification": true,
       "verificationHint": "The GitHub Actions probe received HTTP 403 with a Cloudflare challenge. Open Novel Fire in the in-app WebView to complete verification, then retry.",
       "challengeMarkers": [
@@ -295,7 +295,7 @@
       "rateLimitMs": 1200,
       "status": "gated",
       "statusReason": "site returned a challenge, rate-limit or access-denied page",
-      "lastChecked": "2027-01-01T12:09:55Z",
+      "lastChecked": "2027-01-02T11:05:22Z",
       "needsVerification": true,
       "verificationHint": "The GitHub Actions probe received HTTP 403 with a Cloudflare challenge. Open Novel Ping in the in-app WebView to complete verification, then retry.",
       "challengeMarkers": [
@@ -333,7 +333,7 @@
       "rateLimitMs": 1500,
       "status": "gated",
       "statusReason": "site returned a challenge, rate-limit or access-denied page",
-      "lastChecked": "2027-01-01T12:10:03Z",
+      "lastChecked": "2027-01-02T11:05:30Z",
       "needsVerification": true,
       "verificationHint": "Royal Road uses an Anubis proof-of-work check. Open the source in the in-app WebView once, then retry.",
       "challengeMarkers": [
@@ -371,7 +371,7 @@
       "rateLimitMs": 1200,
       "status": "gated",
       "statusReason": "site returned a challenge, rate-limit or access-denied page",
-      "lastChecked": "2027-01-01T12:10:04Z",
+      "lastChecked": "2027-01-02T11:05:31Z",
       "needsVerification": true,
       "verificationHint": "Scribble Hub is behind Cloudflare. Open the source in the in-app WebView to clear the challenge.",
       "challengeMarkers": [
@@ -409,7 +409,7 @@
       "rateLimitMs": 750,
       "status": "gated",
       "statusReason": "site returned a challenge, rate-limit or access-denied page",
-      "lastChecked": "2027-01-01T12:10:06Z",
+      "lastChecked": "2027-01-02T11:05:33Z",
       "needsVerification": true,
       "verificationHint": "",
       "challengeMarkers": [
@@ -447,7 +447,7 @@
       "rateLimitMs": 750,
       "status": "ready",
       "statusReason": "5 search results; 2276 chapters; 9516 chars / 43 paragraphs",
-      "lastChecked": "2027-01-01T12:10:08Z",
+      "lastChecked": "2027-01-02T11:05:35Z",
       "needsVerification": false,
       "verificationHint": "",
       "challengeMarkers": [
